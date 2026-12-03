@@ -90,8 +90,8 @@
       link: ["contact.html", "Go to the contact page"]
     },
     {
-      keys: ["who runs", "about", "trust", "legit", "nonprofit", "who is behind"],
-      answer: "BWise Overseas is a nonprofit guidance initiative run by <b>Shashwati Guha</b>. Everything we publish is built from official sources, and our Fact Check links every figure back to the university's own page.",
+      keys: ["who runs", "about", "trust", "legit", "who is behind"],
+      answer: "BWise Overseas is a guidance platform run by <b>Shashwati Guha</b>. Everything we publish is built from official sources, and our Fact Check links every figure back to the university's own page.",
       link: ["about.html", "Read our story"]
     },
     {
