@@ -1,24 +1,24 @@
 # BWise Overseas
 
-> Global mobility career choices and studies
+> Study abroad, work and relocation decisions checked against official sources only — free tools for families, students and professionals. No agents, no commissions, no sponsored rankings.
 
-BWise Overseas is a nonprofit guidance initiative that helps families, students and professionals make study, career and relocation decisions on facts — every claim checked against official sources only, and date-stamped. No agents, no commissions, no sponsored rankings.
+BWise Overseas is a guidance platform run by Shashwati Guha. It helps families, students and professionals — many of them in India — decide where to study, work or relocate, using facts taken only from official sources (universities' own pages and government immigration authorities), each figure date-stamped and shown with its source.
 
-- Website: https://www.bwiseoverseas.com/
+- Website: https://bwiseoverseas.com/
 - Contact: inquiry@bwiseoverseas.com
-- Run by: Shashwati Guha
+- Full details: https://bwiseoverseas.com/llms-full.txt
 
 ## The three tools
 
-- **Uni Fact Check** — Check an admission claim against the university's own published rules, across 60 universities in 6 countries. https://www.bwiseoverseas.com/admissions-fact-check.html
-- **Relocation Assessment** — Which countries are worth considering for your profile, then route-by-route eligibility verdicts across 61 routes in 8 countries. Guidance only, not immigration advice. https://www.bwiseoverseas.com/pathway-check/
-- **CareerCompass** — One CV, one country, a career plan built only from firms verified on their own official websites. https://www.bwiseoverseas.com/career-compass/
+- **Uni Fact Check** — Check a university admission claim against the university's own published rules: entry requirements, English-language tests, scholarships and costs. 60 universities in 6 countries (Singapore, Canada, USA, UK, Australia, UAE). Free. https://bwiseoverseas.com/admissions-fact-check.html
+- **Relocation Assessment** — Which countries are worth considering for your profile, then route-by-route eligibility verdicts across 61 immigration routes in 8 countries, checked against official government sources. Guidance only, not immigration advice. First two countries free after email verification. https://bwiseoverseas.com/pathway-check/
+- **CareerCompass** — One CV, one country, a career plan built only from firms verified on their own official websites: 148 firms across India, Singapore, the UAE, the UK and Canada. The CV is processed in the visitor's browser and never uploaded. Short report free. https://bwiseoverseas.com/career-compass/
 
 ## Key pages
 
-- Home: https://www.bwiseoverseas.com/
-- About: https://www.bwiseoverseas.com/about.html
-- How we work: https://www.bwiseoverseas.com/how-we-work.html
-- Research: https://www.bwiseoverseas.com/research.html
-- Trust & standards: https://www.bwiseoverseas.com/trust.html
-- Contact: https://www.bwiseoverseas.com/contact.html
+- Home: https://bwiseoverseas.com/
+- About: https://bwiseoverseas.com/about.html
+- How we work: https://bwiseoverseas.com/how-we-work.html
+- Research: https://bwiseoverseas.com/research.html
+- Trust & standards: https://bwiseoverseas.com/trust.html
+- Contact: https://bwiseoverseas.com/contact.html
