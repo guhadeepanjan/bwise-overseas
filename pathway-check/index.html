@@ -22,7 +22,19 @@
 .pc-intro{color:var(--ink-2);font-size:16px;line-height:1.6;max-width:1060px;margin:0 0 6px}
 .pc-form{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 20px;margin-top:22px}
 .pc-field label{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px;color:var(--ink)}
-.pc-field select{width:100%;height:48px;padding:12px 44px 12px 14px;border:1px solid #c9d2dc;border-radius:12px;font-size:15px;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230a2f5c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.pc-field select{width:100%;height:48px;padding:12px 44px 12px 14px;border:1px solid #c9d2dc;border-radius:12px;font-size:16px;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230a2f5c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.pc-help{font-size:12.5px;color:var(--muted);margin:5px 0 0;line-height:1.45}
+.pc-steps-bar{display:flex;gap:0;list-style:none;margin:0 0 26px;padding:0;counter-reset:pcstep}
+.pc-steps-bar li{flex:1;display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--muted);padding:0 6px 12px 0;border-bottom:3px solid var(--line);transition:border-color .25s,color .25s}
+.pc-steps-bar li .pc-step-n{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--bg-soft);border:1px solid var(--line);color:var(--muted);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;transition:background .25s,color .25s}
+.pc-steps-bar li.done{color:var(--ink-2);border-bottom-color:var(--gold-brand)}
+.pc-steps-bar li.done .pc-step-n{background:var(--gold-soft);color:var(--gold);border-color:#e3d5a8}
+.pc-steps-bar li.now{color:var(--navy);border-bottom-color:var(--navy)}
+.pc-steps-bar li.now .pc-step-n{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media(max-width:640px){.pc-steps-bar li{font-size:11.5px;gap:6px}.pc-steps-bar li .pc-step-n{width:22px;height:22px;font-size:12px}}
+.pc-resume{display:none;background:var(--bg-sky);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-top:16px;font-size:14px;color:var(--ink-2)}
+.pc-resume .pc-linkbtn{font-size:14px}
+.pc-select-item:focus-within{outline:2px solid var(--navy);outline-offset:2px}
 .pc-field select:focus{outline:2px solid var(--navy);outline-offset:1px}
 .pc-form .pc-submit{grid-column:1/-1;margin-top:4px}
 .pc-error{display:none;background:#fdecec;border:1px solid #e5a3a3;color:#7a1f1f;border-radius:12px;padding:12px 16px;margin-top:16px;font-size:14.5px}
@@ -78,7 +90,7 @@
 .pc-verifybox{background:#fff;border:1.5px solid var(--navy-dark);border-radius:20px;padding:24px 26px;margin-top:18px;max-width:860px}
 .pc-vrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:14px}
 .pc-vfield label{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px;color:var(--ink)}
-.pc-vfield input[type=email]{width:340px;max-width:100%;height:48px;padding:12px 14px;border:1px solid #c9d2dc;border-radius:12px;font-size:15.5px}
+.pc-vfield input[type=email]{width:340px;max-width:100%;height:48px;padding:12px 14px;border:1px solid #c9d2dc;border-radius:12px;font-size:16px}
 .pc-vfield input[type=text]{height:48px;padding:12px;border:1px solid #c9d2dc;border-radius:12px;font-size:19px;letter-spacing:.3em;text-align:center;width:210px}
 .pc-vfield input:focus{outline:2px solid var(--navy);outline-offset:1px}
 .pc-consent{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;color:var(--ink-2);margin-top:14px;max-width:760px;line-height:1.5}
@@ -121,21 +133,29 @@
 <link rel="icon" href="../assets/images/brand/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../assets/images/brand/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="../assets/images/brand/favicon-16.png"><link rel="apple-touch-icon" sizes="180x180" href="../assets/images/brand/apple-touch-icon.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Relocation Assessment", "url": "https://bwiseoverseas.com/pathway-check/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "Organization", "name": "BWise Overseas", "url": "https://bwiseoverseas.com/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Relocation Assessment check?", "acceptedAnswer": {"@type": "Answer", "text": "Layer 1 shows which countries are worth considering for your profile. Layer 2 gives a route-by-route eligibility verdict across 61 immigration routes in 8 countries, checked against official sources."}}, {"@type": "Question", "name": "Is this immigration advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is guidance based on published rules, not immigration or legal advice. Always confirm your position with the official authority or a licensed adviser before acting."}}, {"@type": "Question", "name": "Why do I need to verify my email?", "acceptedAnswer": {"@type": "Answer", "text": "Email verification protects your full report and lets us send it to you. The first two countries are free after verification."}}]}</script></head><body><a class="skip-link" href="#main">Skip to main content</a>
 <div class="header-unit"><header class="site-header"><div class="wrap nav">
-<a class="brand" href="../index.html"><img src="../assets/images/brand/bwise-monogram-header.webp" alt="" width="72" height="72"><span class="brand-text"><span class="brand-name">BWISE OVERSEAS</span><span class="brand-sub">Global mobility · Careers · Studies</span></span></a>
+<a class="brand" href="../index.html"><img src="../assets/images/brand/bwise-monogram-header.webp" alt="" width="72" height="72" decoding="async"><span class="brand-text"><span class="brand-name">BWISE OVERSEAS</span><span class="brand-sub">Global mobility · Careers · Studies</span></span></a>
 <button class="nav-toggle" aria-expanded="false" aria-label="Open menu"><span aria-hidden="true" class="menu-icon">☰</span><span>Menu</span></button>
-<nav class="nav-links"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../how-we-work.html">How we work</a><a href="../research.html">Research</a><a href="../admissions-fact-check.html">Admission Fact Check</a><a href="index.html" aria-current="page">Relocation Assessment</a><a href="../career-compass/">CareerCompass</a><a href="../trust.html">Trust</a><a class="btn btn-dark" href="../contact.html" style="padding:10px 18px">Write to us</a></nav>
+<nav class="nav-links" id="navLinks" aria-label="Main"><a href="../index.html">Home</a><div class="nav-group"><button type="button" class="nav-group-btn" aria-expanded="false" aria-haspopup="true">Explore <span aria-hidden="true" class="nav-caret">▾</span></button><div class="nav-drop"><a href="../admissions-fact-check.html">Uni Fact Check</a><a href="../pathway-check/" aria-current="page">Relocation Assessment</a><a href="../career-compass/">CareerCompass</a><a href="../scholarship-finder.html">Scholarship Finder</a><a href="../how-scoring-works.html">How scoring works</a><a href="../data-and-corrections.html">Data &amp; corrections</a></div></div><a href="../research.html">Research</a><div class="nav-group"><button type="button" class="nav-group-btn" aria-expanded="false" aria-haspopup="true">About <span aria-hidden="true" class="nav-caret">▾</span></button><div class="nav-drop"><a href="../about.html">About BWise Overseas</a><a href="../how-we-work.html">How we work</a><a href="../trust.html">Trust &amp; standards</a></div></div><a class="btn btn-dark" href="../contact.html" style="padding:10px 18px">Write to us</a></nav>
 </div></header></div>
+<nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><ol><li><a href="../index.html">Home</a></li><li><span class="crumb-group">Tools</span></li><li aria-current="page">Relocation Assessment</li></ol></div></nav>
 
 <section id="main" tabindex="-1" class="hero hero-navy pc-hero"><div class="wrap pc-wide">
 <p class="eyebrow">BWise Overseas · Relocation Assessment</p>
 <h1 style="margin:12px 0 14px">The right country is the one with a route in for you.</h1>
-<p class="lede" style="font-size:21px">A country can look ideal and still have no way in for you. Another, which you may not have considered, may hold a route you already qualify for. Our work is to separate the two, before you spend money finding out.</p><p style="margin-top:16px;font-size:14.5px;color:#a9c3e2">Route rules last verified against official sources on <b>12 November 2026</b>.</p>
+<p class="lede" style="font-size:21px">A country can look ideal and still have no way in for you. Another, which you may not have considered, may hold a route you already qualify for. Our work is to separate the two, before you spend money finding out.</p><p style="margin-top:16px;font-size:14.5px;color:var(--ink-2)">Route rules last verified against official sources on <b>12 November 2026</b>.</p>
 <div class="hero-meta"><div><b>8</b><span>Countries assessed</span></div><div><b>61</b><span>Routes tested, one by one</span></div><div><b>Monthly</b><span>Official rules, re-verified monthly</span></div></div>
 </div></section>
 
 <section class="section pc-form-sec pc-section"><div class="wrap pc-wide">
+<ol class="pc-steps-bar" id="pc-stepsbar" aria-label="Assessment progress">
+<li class="now" data-stage="1"><span class="pc-step-n" aria-hidden="true">1</span>Your profile</li>
+<li data-stage="2"><span class="pc-step-n" aria-hidden="true">2</span>Country ranking</li>
+<li data-stage="3"><span class="pc-step-n" aria-hidden="true">3</span>Confirm email</li>
+<li data-stage="4"><span class="pc-step-n" aria-hidden="true">4</span>Detailed review</li>
+</ol>
 <h2>Tell us about yourself</h2>
 <p class="pc-intro">Eleven questions, a few minutes. Your answers are assessed here, in your browser, against the rules currently in force. Nothing is sent to us at this stage.</p>
+<div class="pc-resume" id="pc-resume-note">Your answers from last time are filled in below, saved on this device only. Check them before you continue — or <button type="button" class="pc-linkbtn" id="pc-resume-clear">clear them and start again</button>.</div>
 <form id="pc-form" class="pc-form">
   <div class="pc-field"><label for="pc-age">Your age</label>
     <select id="pc-age" required>
@@ -156,15 +176,18 @@
   <div class="pc-field"><label for="pc-english">English test status</label>
     <select id="pc-english" required>
       <option value="none">Not taken yet</option><option value="below6">Taken — around IELTS 5.0–5.5</option><option value="ielts6">Taken — around IELTS 6.0–6.5</option><option value="ielts7" selected>Taken — around IELTS 7.0–7.5</option><option value="ielts8">Taken — IELTS 8.0 or above</option><option value="native">Native-level English / exempt</option>
-    </select></div>
+    </select>
+    <p class="pc-help">IELTS is the English test most route rules are written around. If you sat a different test, choose the band closest to your score.</p></div>
   <div class="pc-field"><label for="pc-income">Current annual income</label>
     <select id="pc-income" required>
       <option value="lt25">Under ₹25 lakh</option><option value="25-50">₹25–50 lakh</option><option value="50-1cr" selected>₹50 lakh – ₹1 crore</option><option value="1-2cr">₹1–2 crore</option><option value="gt2cr">Over ₹2 crore</option>
-    </select></div>
+    </select>
+    <p class="pc-help">Your yearly income before tax, in the bands shown. A few routes set a minimum salary; most do not.</p></div>
   <div class="pc-field"><label for="pc-funds">Funds you could demonstrate for migration and settlement</label>
     <select id="pc-funds" required>
       <option value="lt10">Under ₹10 lakh</option><option value="10-25">₹10–25 lakh</option><option value="25-50" selected>₹25–50 lakh</option><option value="50-1cr">₹50 lakh – ₹1 crore</option><option value="1-3cr">₹1–3 crore</option><option value="gt3cr">Over ₹3 crore</option>
-    </select></div>
+    </select>
+    <p class="pc-help">Savings, deposits or investments in your name that you could show as evidence. Only some routes ask for proof of funds.</p></div>
   <div class="pc-field"><label for="pc-offer">Do you have a job offer in a target country?</label>
     <select id="pc-offer" required>
       <option value="no" selected>No</option><option value="yes">Yes</option>
@@ -244,11 +267,11 @@
 
 <style>.bw-faq{max-width:820px;margin:0 auto;padding:8px 24px 56px}.bw-faq h2{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:clamp(28px,4vw,38px);text-align:center;margin:0 0 24px}.bw-faq details{border:1px solid #dde4ea;border-radius:14px;background:#fff;padding:16px 20px;margin:0 0 12px}.bw-faq summary{font-weight:700;cursor:pointer;font-size:16px}.bw-faq p{margin:10px 0 2px;color:#3f4d59;line-height:1.6;font-size:15px}</style><section class="bw-faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2><details><summary>What does the Relocation Assessment check?</summary><p>Layer 1 shows which countries are worth considering for your profile. Layer 2 gives a route-by-route eligibility verdict across 61 immigration routes in 8 countries, checked against official sources.</p></details><details><summary>Is this immigration advice?</summary><p>No. It is guidance based on published rules, not immigration or legal advice. Always confirm your position with the official authority or a licensed adviser before acting.</p></details><details><summary>Why do I need to verify my email?</summary><p>Email verification protects your full report and lets us send it to you. The first two countries are free after verification.</p></details></section>
 <footer class="footer"><div class="wrap"><div class="footer-grid">
-<div><img class="footer-logo" src="../assets/images/brand/bwise-logo-footer.webp" alt="BWise Overseas" width="550" height="177"><p class="small">Global mobility · Career choices · Studies<br>Email: <a href="mailto:inquiry@bwiseoverseas.com" style="display:inline">inquiry@bwiseoverseas.com</a></p><div class="social-row"><a href="https://youtube.com/@bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26.2 26.2 0 0 0 2 12a26.2 26.2 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26.2 26.2 0 0 0 22 12a26.2 26.2 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12L10 15.2z"/></svg></a><a href="https://www.linkedin.com/company/bwise-overseas/" target="_blank" rel="noopener" aria-label="BWise Overseas on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a><a href="https://instagram.com/bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
+<div><img class="footer-logo" loading="lazy" decoding="async" src="../assets/images/brand/bwise-logo-footer.webp" alt="BWise Overseas" width="550" height="177"><p class="small">Global mobility · Career choices · Studies<br>Email: <a href="mailto:inquiry@bwiseoverseas.com" style="display:inline">inquiry@bwiseoverseas.com</a></p><div class="social-row"><a href="https://youtube.com/@bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26.2 26.2 0 0 0 2 12a26.2 26.2 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26.2 26.2 0 0 0 22 12a26.2 26.2 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12L10 15.2z"/></svg></a><a href="https://www.linkedin.com/company/bwise-overseas/" target="_blank" rel="noopener" aria-label="BWise Overseas on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a><a href="https://instagram.com/bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
 <div><h3>Explore</h3><a href="../how-we-work.html">How we work</a><a href="../trust.html">Trust &amp; standards</a><a href="../research.html">Research &amp; insights</a><a href="../how-scoring-works.html">How scoring works</a><a href="../data-and-corrections.html">Data &amp; corrections</a></div>
 <div><h3>Tools</h3><a href="../admissions-fact-check.html">Uni Fact Check</a><a href="../pathway-check/">Relocation Assessment</a><a href="../career-compass/">CareerCompass</a><a href="../scholarship-finder.html">Scholarship Finder</a></div>
 <div><h3>Legal</h3><a href="../disclaimer.html">Disclaimer</a><a href="../privacy-policy.html">Privacy policy</a><a href="../terms-of-use.html">Terms of use</a></div>
-</div><div class="footer-bottom"><span class="small">© 2026 BWise Overseas</span><span class="small">bwiseoverseas.com</span></div></div></footer>
+</div><div class="footer-bottom"><span class="small">© 2026 BWise Overseas</span><span class="small">bwiseoverseas.com</span><a class="small to-top" href="#main">Back to top ↑</a></div></div></footer>
 <script src="../assets/js/main.js"></script>
 <script src="pathway-check.js"></script>
 <script src="../assets/js/chatbot.js" defer></script>

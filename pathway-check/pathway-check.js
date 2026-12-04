@@ -68,6 +68,58 @@
   }
   function el(id) { return document.getElementById(id); }
 
+  /* Stage stepper (Your profile → Country ranking → Confirm email →
+     Detailed review). States are carried by number + label as well as
+     colour, and the current stage is exposed via aria-current. */
+  function setStage(n) {
+    var bar = el("pc-stepsbar");
+    if (!bar) return;
+    Array.prototype.forEach.call(bar.querySelectorAll("li"), function (li) {
+      var s = parseInt(li.getAttribute("data-stage"), 10);
+      li.classList.toggle("done", s < n);
+      li.classList.toggle("now", s === n);
+      if (s === n) li.setAttribute("aria-current", "step");
+      else li.removeAttribute("aria-current");
+    });
+  }
+
+  /* Save & resume: the eleven answers are kept in this browser only
+     (localStorage), never sent anywhere, and can be cleared in one tap. */
+  var SAVE_KEY = "pc_answers_v1";
+  var FIELD_IDS = ["pc-age", "pc-education", "pc-field", "pc-experience", "pc-english", "pc-income", "pc-funds", "pc-offer", "pc-family", "pc-residence", "pc-goal"];
+  function saveAnswers() {
+    try {
+      var out = {};
+      FIELD_IDS.forEach(function (id) { var f = el(id); if (f) out[id] = f.value; });
+      localStorage.setItem(SAVE_KEY, JSON.stringify(out));
+    } catch (e) { /* storage unavailable — the assessment still works */ }
+  }
+  function restoreAnswers() {
+    var raw;
+    try { raw = localStorage.getItem(SAVE_KEY); } catch (e) { return; }
+    if (!raw) return;
+    var saved;
+    try { saved = JSON.parse(raw); } catch (e) { return; }
+    var applied = false;
+    FIELD_IDS.forEach(function (id) {
+      var f = el(id);
+      if (f && saved[id] && f.querySelector('option[value="' + saved[id] + '"]')) { f.value = saved[id]; applied = true; }
+    });
+    if (applied) {
+      var note = el("pc-resume-note");
+      if (note) note.style.display = "block";
+    }
+  }
+  function clearAnswers() {
+    try { localStorage.removeItem(SAVE_KEY); } catch (e) {}
+    var note = el("pc-resume-note");
+    if (note) note.style.display = "none";
+    FIELD_IDS.forEach(function (id) {
+      var f = el(id);
+      if (f) { var d = f.querySelector("option[selected]"); f.selectedIndex = d ? d.index : 0; }
+    });
+  }
+
   /* ---------- language requirement parsing (dataset text) ---------- */
   function langRequirement(text) {
     if (!text) return { type: "none" };
@@ -410,6 +462,7 @@
 
     el("pc-results").style.display = "block";
     el("pc-select-sec").style.display = "block";
+    setStage(2);
     el("pc-results").scrollIntoView({ behavior: "smooth", block: "start" });
     return { ranked: ranked, results: results, byCountry: byCountry };
   }
@@ -604,6 +657,7 @@
     }).join("");
     el("pc-detail-cards").innerHTML = html;
     el("pc-print-sub").textContent = "Detailed review: " + countries.join(" and ") + ". Prepared against official rules verified on 12 November 2026. General guidance, not immigration advice.";
+    setStage(4);
     el("pc-detail").style.display = "block";
     el("pc-consult").style.display = "block";
     el("pc-detail").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -613,6 +667,13 @@
   function init() {
     var form = el("pc-form");
     if (!form) return;
+    restoreAnswers();
+    FIELD_IDS.forEach(function (id) {
+      var f = el(id);
+      if (f) f.addEventListener("change", saveAnswers);
+    });
+    var clearBtn = el("pc-resume-clear");
+    if (clearBtn) clearBtn.addEventListener("click", clearAnswers);
     fetch("pathway-data.v1.json")
       .then(function (r) { return r.json(); })
       .then(function (d) { DATA = d; })
@@ -647,6 +708,7 @@
         renderDetail();
         return;
       }
+      setStage(3);
       el("pc-verify-sec").style.display = "block";
       el("pc-verify-sec").scrollIntoView({ behavior: "smooth", block: "start" });
     });
