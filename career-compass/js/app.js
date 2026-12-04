@@ -33,6 +33,16 @@
   }
   function show(id) { $(id).hidden = false; }
   function hide(id) { $(id).hidden = true; }
+
+  /* Progress indicator: Step 1 CV → 2 Confirm profile → 3 Summary →
+     4 Full report. The bar is paired with a text label, never colour alone. */
+  var STEP_LABELS = { 1: "Start with your CV", 2: "Confirm your profile", 3: "Your summary", 4: "Your full report" };
+  function setStep(n) {
+    var fill = $("ccProgressFill"), label = $("ccProgressLabel"), bar = $("ccProgress");
+    if (fill) fill.style.width = (n * 25) + "%";
+    if (bar) bar.setAttribute("aria-valuenow", String(n));
+    if (label) label.textContent = "Step " + n + " of 4 — " + STEP_LABELS[n];
+  }
   function scrollTo(id) { $(id).scrollIntoView({ behavior: "smooth", block: "start" }); }
 
   // ---------------------------------------------------------------- countries
@@ -162,6 +172,7 @@
     state.profile = window.CC_EXTRACT.extractProfile(text);
     if ($("linkedinUrl").value.trim()) { state.profile.linkedinUrl = $("linkedinUrl").value.trim(); }
     renderProfileForm();
+    setStep(2);
     show("stepProfile"); scrollTo("stepProfile");
   });
 
@@ -210,7 +221,7 @@
   }
 
   $("countrySelect").addEventListener("change", function () { state.country = this.value; renderCountries(); });
-  $("backToIntake").addEventListener("click", function () { scrollTo("stepIntake"); });
+  $("backToIntake").addEventListener("click", function () { setStep(1); show("stepIntake"); scrollTo("stepIntake"); });
 
   $("confirmBtn").addEventListener("click", function () {
     var p = state.profile, prov = p.provenance || {};
@@ -234,6 +245,7 @@
     } catch (e) { /* storage unavailable — session continues in memory */ }
     state.report = window.CC_REPORT.generateReport(p, state.country, FIRMS, META);
     renderSummary();
+    setStep(3);
     show("stepSummary"); hide("stepReport");
     $("gateBox").style.display = "";
     resetGate();
@@ -423,6 +435,7 @@
           $("gateDone").innerHTML = "<h3>Full report unlocked ✓</h3><p>Verified for " + esc(state.unlockedEmail) + ". Your full report is below.</p>";
           show("gateDone");
           renderReport();
+          setStep(4);
           show("stepReport");
           scrollTo("stepReport");
         } else if (out.status >= 500) {
@@ -631,6 +644,7 @@
     try { sessionStorage.removeItem("cc_unlocked"); } catch (e) {}
     state.profile = null; state.report = null; state.unlockedEmail = null;
     hide("stepProfile"); hide("stepSummary"); hide("stepReport");
+    setStep(1);
     scrollTo("stepIntake");
     $("intakeErr").textContent = "";
     var dm = $("deleteMsg"); if (dm) dm.textContent = "Deleted: your CareerCompass data held in this browser (profile, consent record, saved items and task states) has been removed. It was kept only in this browser — not on any BWise Overseas server — so this deletion is complete.";
