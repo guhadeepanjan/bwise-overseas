@@ -35,7 +35,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font
 a{color:inherit}
 .skip-link{position:absolute;left:16px;top:-64px;z-index:200;background:var(--navy);color:#fff;padding:12px 20px;border-radius:0 0 12px 12px;font-weight:700;text-decoration:none;transition:top .2s}
 .skip-link:focus{top:0;color:#fff}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 img{max-width:100%;height:auto;display:block}
 button,[role="button"]{min-height:44px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
@@ -77,6 +77,30 @@ h4{font-family:var(--sans);font-size:16px;font-weight:700;margin:0}
 .btn-gold:hover{background:var(--navy-dark);border-color:var(--navy-dark);color:#fff}
 .nav-toggle{display:none;align-items:center;gap:6px;padding:0 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer;flex-shrink:0}
 .nav-toggle .menu-icon{font-size:15px;line-height:1}
+
+/* ---------- Grouped nav (Explore / About dropdowns) + breadcrumbs ---------- */
+.nav-group{position:relative;display:flex;align-items:center}
+.nav-group-btn{display:inline-flex;align-items:center;gap:5px;padding:10px 7px;min-height:44px;background:none;border:none;border-radius:999px;font:inherit;font-size:13px;font-weight:600;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.nav-group-btn:hover{background:var(--bg-soft);color:var(--ink)}
+.nav-group-btn .nav-caret{font-size:10px;transition:transform .18s}
+.nav-group.open .nav-group-btn .nav-caret{transform:rotate(180deg)}
+.nav-group-btn[aria-current="page"]{background:#e8eef5;color:var(--navy)}
+.nav-drop{display:none;position:absolute;top:calc(100% + 6px);left:0;z-index:90;min-width:238px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px rgba(20,32,28,.14);padding:8px;flex-direction:column}
+.nav-drop a{justify-content:flex-start;padding:11px 12px;border-radius:10px;font-size:13.5px}
+.nav-group.open .nav-drop{display:flex}
+@media(hover:hover) and (min-width:1241px){
+  .nav-group:hover .nav-drop,.nav-group:focus-within .nav-drop{display:flex}
+}
+.crumbs{border-bottom:1px solid var(--line);background:rgba(255,255,255,.6)}
+.crumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;list-style:none;margin:0;padding:9px 0;font-size:13px}
+.crumbs li{display:inline-flex;align-items:center;gap:10px;color:var(--muted);font-weight:600}
+.crumbs li+li:before{content:"›";color:var(--muted);font-weight:400}
+.crumbs a{color:var(--navy);text-decoration:none;font-weight:600}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .crumb-group{color:var(--muted)}
+.crumbs li[aria-current="page"]{color:var(--ink-2)}
+.footer .to-top{color:#fff;font-weight:700}
+.footer .to-top:hover{color:var(--gold-bright)}
 
 /* ---------- Hero ---------- */
 .hero{padding:72px 0 56px;background:linear-gradient(180deg,#fbfdfc 0%,#fff 80%)}
@@ -330,6 +354,13 @@ h4{font-family:var(--sans);font-size:16px;font-weight:700;margin:0}
   .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:12px 24px 18px;gap:2px;z-index:70}
   .nav-links a{justify-content:flex-start;font-size:14px;padding:12px;min-height:44px}
   .nav-links.open{display:flex}
+}
+@media(max-width:1240px){
+  .nav-group{flex-direction:column;align-items:stretch;width:100%}
+  .nav-group-btn{justify-content:flex-start;font-size:14px;padding:12px;width:100%}
+  .nav-drop{position:static;display:none;box-shadow:none;border:none;border-radius:0;padding:0 0 6px 16px;min-width:0;background:transparent}
+  .nav-group.open .nav-drop{display:flex}
+  .nav-drop a{padding:11px 12px}
 }
 @media(max-width:600px){
   .cards,.steps,.footer-grid,.form-row,.two-col,.stat-row,.why-grid,.bwise-grid{grid-template-columns:1fr}
