@@ -75,11 +75,31 @@
   .nav-links .btn-dark{background:var(--navy);border-color:var(--navy);color:#fff}
   .nav-links .btn-dark:hover{background:var(--navy-dark);border-color:var(--navy-dark)}
   .nav-toggle{display:none;align-items:center;gap:6px;padding:0 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer;flex-shrink:0}
+  /* Grouped nav (Explore / About dropdowns) + breadcrumbs — mirrors design.css */
+  .nav-group{position:relative;display:flex;align-items:center}
+  .nav-group-btn{display:inline-flex;align-items:center;gap:5px;padding:10px 7px;min-height:44px;background:none;border:none;border-radius:999px;font:inherit;font-size:13px;font-weight:600;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+  .nav-group-btn:hover{background:var(--bg-soft);color:var(--ink)}
+  .nav-group-btn .nav-caret{font-size:10px;transition:transform .18s}
+  .nav-group.open .nav-group-btn .nav-caret{transform:rotate(180deg)}
+  .nav-drop{display:none;position:absolute;top:calc(100% + 6px);left:0;z-index:90;min-width:238px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px rgba(20,32,28,.14);padding:8px;flex-direction:column}
+  .nav-drop a{justify-content:flex-start;padding:11px 12px;border-radius:10px;font-size:13.5px}
+  .nav-group.open .nav-drop{display:flex}
+  @media(hover:hover) and (min-width:1241px){.nav-group:hover .nav-drop,.nav-group:focus-within .nav-drop{display:flex}}
+  .crumbs{border-bottom:1px solid var(--line);background:rgba(255,255,255,.6)}
+  .crumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;list-style:none;margin:0;padding:9px 0;font-size:13px}
+  .crumbs li{display:inline-flex;align-items:center;gap:10px;color:var(--muted);font-weight:600}
+  .crumbs li+li:before{content:"›";color:var(--muted);font-weight:400}
+  .crumbs a{color:var(--navy);text-decoration:none;font-weight:600}
+  .crumbs li[aria-current="page"]{color:var(--ink-2)}
   @media(max-width:1240px){
     .nav-toggle{display:inline-flex;align-items:center}
     .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:12px 20px 18px;gap:2px}
     .nav-links.open{display:flex}
     .nav-links a{justify-content:flex-start;font-size:14px;padding:12px;min-height:44px}
+    .nav-group{flex-direction:column;align-items:stretch;width:100%}
+    .nav-group-btn{justify-content:flex-start;font-size:14px;padding:12px;width:100%}
+    .nav-drop{position:static;display:none;box-shadow:none;border:none;border-radius:0;padding:0 0 6px 16px;min-width:0;background:transparent}
+    .nav-group.open .nav-drop{display:flex}
   }
   @media(max-width:600px){
     .brand img{height:32px;width:auto}
@@ -137,6 +157,7 @@
   .card-tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--navy)}
   .card h3{font-size:21px;margin:0;letter-spacing:-.01em}
   .card p{margin:0;color:var(--ink-2);font-size:15px;flex:1}
+  .card-meta{font-size:13px;font-weight:600;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:2px}
   .card-link{font-weight:700;font-size:14px;color:var(--gold);margin-top:10px}
   .card-link::after{content:" →"}
 
@@ -239,9 +260,9 @@
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <div class="header-unit"><header class="site-header"><div class="wrap nav">
-<a class="brand" href="index.html"><img src="assets/images/brand/bwise-monogram-header.webp" alt="" width="72" height="72"><span class="brand-text"><span class="brand-name">BWISE OVERSEAS</span><span class="brand-sub">Global mobility · Careers · Studies</span></span></a>
+<a class="brand" href="index.html"><img src="assets/images/brand/bwise-monogram-header.webp" alt="" width="72" height="72" decoding="async"><span class="brand-text"><span class="brand-name">BWISE OVERSEAS</span><span class="brand-sub">Global mobility · Careers · Studies</span></span></a>
 <button class="nav-toggle" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span aria-hidden="true" class="menu-icon">☰</span><span>Menu</span></button>
-<nav class="nav-links" id="navLinks" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="how-we-work.html">How we work</a><a href="research.html">Research</a><a href="admissions-fact-check.html">Admission Fact Check</a><a href="pathway-check/">Relocation Assessment</a><a href="career-compass/">CareerCompass</a><a href="trust.html">Trust</a><a class="btn btn-dark" href="contact.html" style="padding:10px 18px">Write to us</a></nav>
+<nav class="nav-links" id="navLinks" aria-label="Main"><a href="index.html" aria-current="page">Home</a><div class="nav-group"><button type="button" class="nav-group-btn" aria-expanded="false" aria-haspopup="true">Explore <span aria-hidden="true" class="nav-caret">▾</span></button><div class="nav-drop"><a href="admissions-fact-check.html">Uni Fact Check</a><a href="pathway-check/">Relocation Assessment</a><a href="career-compass/">CareerCompass</a><a href="scholarship-finder.html">Scholarship Finder</a><a href="how-scoring-works.html">How scoring works</a><a href="data-and-corrections.html">Data &amp; corrections</a></div></div><a href="research.html">Research</a><div class="nav-group"><button type="button" class="nav-group-btn" aria-expanded="false" aria-haspopup="true">About <span aria-hidden="true" class="nav-caret">▾</span></button><div class="nav-drop"><a href="about.html">About BWise Overseas</a><a href="how-we-work.html">How we work</a><a href="trust.html">Trust &amp; standards</a></div></div><a class="btn btn-dark" href="contact.html" style="padding:10px 18px">Write to us</a></nav>
 </div></header></div>
 
 <main id="main">
@@ -249,7 +270,7 @@
   <!-- HERO -->
   <div class="hero">
     <div class="wrap">
-      <img class="hero-logo" src="assets/images/brand/bwise-logo-hero.webp" alt="BWise Overseas" width="900" height="289" />
+      <img class="hero-logo" src="assets/images/brand/bwise-logo-hero.webp" alt="BWise Overseas" width="900" height="289" / decoding="async">
       <p class="hero-label">BWise Overseas · Global mobility career choices and studies</p>
       <h1>Study. Work. Move.<br />Decided on <em>facts,</em><br />not sales talk.</h1>
       <p class="hero-sub">Three simple tools for the biggest decisions a family makes — university admissions, relocating to a new country, and the next step in a career. Every answer checked against an official source. Nothing sponsored. Nothing sold to you.</p>
@@ -260,7 +281,7 @@
       <nav class="journey" aria-label="Start with your goal" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px"><a class="btn btn-ghost" href="#fact-check">Study →</a><a class="btn btn-ghost" href="#career">Work →</a><a class="btn btn-ghost" href="#relocation">Move →</a></nav>
       <p class="hero-note">Free to start · No agent will call you · Sources shown on every answer</p>
       <div class="hero-media">
-        <img src="assets/images/photo/airport-departure-1600.webp" srcset="assets/images/photo/airport-departure-480.webp 480w, assets/images/photo/airport-departure-960.webp 960w, assets/images/photo/airport-departure-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1120px" width="1920" height="1280" fetchpriority="high" alt="A family watches a plane take off at golden hour — the start of a move abroad" />
+        <img src="assets/images/photo/airport-departure-1600.webp" srcset="assets/images/photo/airport-departure-480.webp 480w, assets/images/photo/airport-departure-960.webp 960w, assets/images/photo/airport-departure-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1120px" width="1920" height="1280" fetchpriority="high" alt="A family watches a plane take off at golden hour — the start of a move abroad" / decoding="async">
         <div class="hero-caption"><span>For Indian families planning study, work and life abroad.</span><span>Official sources only — universities, governments, employers.</span></div>
       </div>
     </div>
@@ -291,6 +312,7 @@
             <span class="card-tag">Study · For parents &amp; students</span>
             <h3>Uni Fact Check</h3>
             <p>Is this agent telling you the truth? Check admission claims against the university's own website — before you pay anyone.</p>
+            <span class="card-meta">Free · About 2 minutes · No sign-up needed</span>
             <span class="card-link">Check a claim</span>
           </div>
         </a>
@@ -300,6 +322,7 @@
             <span class="card-tag">Move · For professionals &amp; families</span>
             <h3>Relocation Assessment</h3>
             <p>Where can you actually move? See which countries fit, then a route-by-route eligibility verdict for the ones you choose.</p>
+            <span class="card-meta">Free · About 4 minutes · Detailed review of 2 countries after a quick email check</span>
             <span class="card-link">Assess your routes</span>
           </div>
         </a>
@@ -309,6 +332,7 @@
             <span class="card-tag">Work · For experienced professionals</span>
             <h3>CareerCompass</h3>
             <p>One CV. One country. A career plan built on verified firms — who hires, what skills, where, and a 30-60-90-day plan.</p>
+            <span class="card-meta">Free at launch · About 10 minutes · Full report included</span>
             <span class="card-link">Build my plan</span>
           </div>
         </a>
@@ -473,7 +497,7 @@
 
 <footer>
   <div class="wrap foot">
-    <div><img class="footer-logo" src="assets/images/brand/bwise-logo-footer.webp" alt="BWise Overseas" width="550" height="177"><br />Study. Work. Move. Decided on facts.<div class="social-row"><a href="https://youtube.com/@bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 7.93 0 12 0 12s0 4.07.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 16.07 24 12 24 12s0-4.07-.5-5.8zM9.6 15.6V8.4l6.27 3.6z"/></svg></a><a href="https://www.linkedin.com/company/bwise-overseas/" target="_blank" rel="noopener" aria-label="BWise Overseas on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a><a href="https://www.instagram.com/bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38c-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.72 1.48 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg></a></div></div>
+    <div><img class="footer-logo" loading="lazy" decoding="async" src="assets/images/brand/bwise-logo-footer.webp" alt="BWise Overseas" width="550" height="177"><br />Study. Work. Move. Decided on facts.<div class="social-row"><a href="https://youtube.com/@bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 7.93 0 12 0 12s0 4.07.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 16.07 24 12 24 12s0-4.07-.5-5.8zM9.6 15.6V8.4l6.27 3.6z"/></svg></a><a href="https://www.linkedin.com/company/bwise-overseas/" target="_blank" rel="noopener" aria-label="BWise Overseas on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a><a href="https://www.instagram.com/bwiseoverseas" target="_blank" rel="noopener" aria-label="BWise Overseas on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38c-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.72 1.48 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg></a></div></div>
     <nav aria-label="Footer">
       <a href="https://bwiseoverseas.com/admissions-fact-check.html">Uni Fact Check</a>
       <a href="https://bwiseoverseas.com/pathway-check/">Relocation Assessment</a>
@@ -503,6 +527,23 @@
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
   links.addEventListener('click',function(e){ if(e.target.tagName==='A'){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); } });
+
+  // Grouped nav dropdowns (Explore / About)
+  var navGroups=[].slice.call(document.querySelectorAll('.nav-group'));
+  function closeNavGroups(except){
+    navGroups.forEach(function(g){ if(g!==except){ g.classList.remove('open'); var b=g.querySelector('.nav-group-btn'); if(b) b.setAttribute('aria-expanded','false'); } });
+  }
+  navGroups.forEach(function(g){
+    var b=g.querySelector('.nav-group-btn');
+    if(!b) return;
+    b.addEventListener('click',function(){
+      var open=g.classList.toggle('open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open) closeNavGroups(g);
+    });
+  });
+  document.addEventListener('click',function(e){ if(!e.target.closest || !e.target.closest('.nav-group')) closeNavGroups(null); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeNavGroups(null); });
 
   // Sample Uni Fact Check verdicts (illustrative)
   var verdicts={
