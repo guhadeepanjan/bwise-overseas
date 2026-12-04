@@ -12,6 +12,7 @@ BWise Overseas is a guidance platform run by Shashwati Guha. It helps families, 
 
 - **Uni Fact Check** — Check a university admission claim against the university's own published rules: entry requirements, English-language tests, scholarships and costs. 60 universities in 6 countries (Singapore, Canada, USA, UK, Australia, UAE). Free. https://bwiseoverseas.com/admissions-fact-check.html
 - **Relocation Assessment** — Which countries are worth considering for your profile, then route-by-route eligibility verdicts across 61 immigration routes in 8 countries, checked against official government sources. Guidance only, not immigration advice. First two countries free after email verification. https://bwiseoverseas.com/pathway-check/
+- **Scholarship Finder** — The published scholarship information held in the Uni Fact Check dataset: 59 universities across the same 6 countries, searchable by country or keyword. Only what universities publish; nothing invented. Free. https://bwiseoverseas.com/scholarship-finder.html
 - **CareerCompass** — One CV, one country, a career plan built only from firms verified on their own official websites: 148 firms across India, Singapore, the UAE, the UK and Canada. The CV is processed in the visitor's browser and never uploaded. Short report free. https://bwiseoverseas.com/career-compass/
 
 ## Key pages
@@ -21,4 +22,7 @@ BWise Overseas is a guidance platform run by Shashwati Guha. It helps families, 
 - How we work: https://bwiseoverseas.com/how-we-work.html
 - Research: https://bwiseoverseas.com/research.html
 - Trust & standards: https://bwiseoverseas.com/trust.html
+- How scoring works: https://bwiseoverseas.com/how-scoring-works.html
+- Data & corrections: https://bwiseoverseas.com/data-and-corrections.html
+- Sample Relocation Assessment: https://bwiseoverseas.com/pathway-check/sample.html
 - Contact: https://bwiseoverseas.com/contact.html
