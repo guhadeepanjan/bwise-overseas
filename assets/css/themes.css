@@ -1,0 +1,242 @@
+/* BWise Overseas — visitor colour themes, 2026-12-06
+   A Light / Dark / Blue selector in the site header, modelled on the
+   Banking on AI atlas switcher. Light is the site's existing design,
+   untouched: every rule below applies only under
+   html[data-theme="dark"] or html[data-theme="blue"], which the small
+   head script sets from localStorage ("bwise-theme") before first
+   paint. The palettes re-map the design.css token set and re-skin the
+   surfaces that design.css and page-local styles hard-code to white.
+   Text/background pairs were checked to WCAG AA (4.5:1) per theme. */
+:root{
+  --surface:#fff;
+  --surface-2:#fff;
+  --field:#fff;
+  --field-line:#c9d2dc;
+  --header-bg:rgba(255,255,255,.86);
+  --current-bg:#e8eef5;
+  --navy-text:#0a2f5c;
+  --tint-blue:#e8eef5;
+}
+
+/* ---------- Theme selector (header) ---------- */
+.themeswitch{display:inline-flex;gap:2px;background:var(--bg-soft);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none;margin-left:10px}
+.themeswitch button{font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:5px 11px;cursor:pointer;min-height:32px}
+.themeswitch button:hover{color:var(--ink)}
+.themeswitch button.active{background:var(--navy);color:#fff}
+.themeswitch button.active:hover{color:#fff}
+@media(max-width:1240px){
+  .themeswitch{margin:8px 0 2px;align-self:flex-start}
+}
+@media(max-width:600px){
+  .themeswitch button{padding:4px 8px;font-size:11.5px}
+}
+
+/* ================= DARK ================= */
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0b1120;
+  --bg-soft:#121b2e;
+  --bg-sky:#16233c;
+  --ink:#eef2f8;
+  --ink-2:#c6d2e2;
+  --muted:#97a8bf;
+  --line:#2b3a55;
+  --gold:#e3bc4f;
+  --gold-bright:#ecc95e;
+  --gold-brand:#d9b45c;
+  --gold-soft:#292208;
+  --surface:#131e33;
+  --surface-2:#182740;
+  --field:#101a2d;
+  --field-line:#3a4f73;
+  --header-bg:rgba(10,16,30,.88);
+  --current-bg:#1e3050;
+  --navy-text:#8db9ec;
+  --tint-blue:#1d2c47;
+}
+/* navy used as TEXT on light surfaces in the base design — lift it */
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .kicker,
+html[data-theme="dark"] .hero-label,
+html[data-theme="dark"] .card-tag,
+html[data-theme="dark"] .abstract-label,
+html[data-theme="dark"] .toc-label,
+html[data-theme="dark"] .section-label,
+html[data-theme="dark"] .crumbs a,
+html[data-theme="dark"] .references a,
+html[data-theme="dark"] .contact-strip a,
+html[data-theme="dark"] .fc-field label,
+html[data-theme="dark"] .fc-progress,
+html[data-theme="dark"] .fc-inr,
+html[data-theme="dark"] .fc-scholrow .fc-open,
+html[data-theme="dark"] .fc-sources a,
+html[data-theme="dark"] .pc-counts,
+html[data-theme="dark"] .pc-facts b,
+html[data-theme="dark"] .pc-sources a,
+html[data-theme="dark"] .pc-linkbtn,
+html[data-theme="dark"] .pc-steps-bar li.now,
+html[data-theme="dark"] details.fc-details>summary:hover{color:var(--navy-text)}
+html[data-theme="dark"] a:focus-visible,
+html[data-theme="dark"] button:focus-visible,
+html[data-theme="dark"] input:focus-visible,
+html[data-theme="dark"] select:focus-visible,
+html[data-theme="dark"] textarea:focus-visible,
+html[data-theme="dark"] summary:focus-visible,
+html[data-theme="dark"] [tabindex]:focus-visible{outline-color:var(--navy-text)}
+/* header & nav */
+html[data-theme="dark"] .header-unit{background:var(--header-bg)}
+html[data-theme="dark"] .crumbs{background:rgba(10,16,30,.55)}
+html[data-theme="dark"] .nav-drop{background:var(--surface-2);box-shadow:0 18px 44px rgba(0,0,0,.5)}
+html[data-theme="dark"] .nav-toggle{background:var(--surface)}
+html[data-theme="dark"] .nav-links a[aria-current="page"],
+html[data-theme="dark"] .nav-group-btn[aria-current="page"]{background:var(--current-bg);color:var(--navy-text)}
+@media(max-width:1240px){
+  html[data-theme="dark"] .nav-links{background:var(--surface)}
+}
+/* surfaces that the base design hard-codes to white */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .insight,
+html[data-theme="dark"] .toc,
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .col-card,
+html[data-theme="dark"] .why-card,
+html[data-theme="dark"] .cert-item,
+html[data-theme="dark"] .bwise-card,
+html[data-theme="dark"] .insight-box,
+html[data-theme="dark"] .pet-item,
+html[data-theme="dark"] .form,
+html[data-theme="dark"] .fc-chips span,
+html[data-theme="dark"] .u-card,
+html[data-theme="dark"] details.u-det,
+html[data-theme="dark"] .bw-faq details,
+html[data-theme="dark"] .cbyc .card,
+html[data-theme="dark"] .sf-card,
+html[data-theme="dark"] .fc-result,
+html[data-theme="dark"] .fc-cost,
+html[data-theme="dark"] .pc-country,
+html[data-theme="dark"] .pc-card,
+html[data-theme="dark"] .pc-select-item,
+html[data-theme="dark"] .pc-verifybox,
+html[data-theme="dark"] .checker,
+html[data-theme="dark"] .tab-panel,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .tab-btn,
+html[data-theme="dark"] .btn-ghost,
+html[data-theme="dark"] .btn-light,
+html[data-theme="dark"] .cbyc .btn-light,
+html[data-theme="dark"] .btn-secondary{background:var(--surface)}
+html[data-theme="dark"] .section-dark .card{background:var(--surface)}
+html[data-theme="dark"] .bw-table td{background:var(--surface)}
+html[data-theme="dark"] .bw-table th,
+html[data-theme="dark"] .bw-table td,
+html[data-theme="dark"] .u-table th,
+html[data-theme="dark"] .u-table td{border-color:var(--line)}
+html[data-theme="dark"] .u-table th{background:var(--bg-soft)}
+html[data-theme="dark"] .u-card,
+html[data-theme="dark"] details.u-det,
+html[data-theme="dark"] .sf-card,
+html[data-theme="dark"] .bw-faq details{border-color:var(--line)}
+html[data-theme="dark"] .bw-faq p{color:var(--ink-2)}
+html[data-theme="dark"] .card:hover,
+html[data-theme="dark"] .insight:hover{border-color:#41597e}
+/* tinted panels */
+html[data-theme="dark"] .col-card.blue-tint{background:var(--bg-sky)}
+html[data-theme="dark"] .col-card.teal-tint{background:#1a2a44}
+html[data-theme="dark"] .col-card.purple-tint{background:#262040}
+html[data-theme="dark"] .col-card.orange-tint{background:var(--gold-soft)}
+html[data-theme="dark"] .pet-letter.blue,
+html[data-theme="dark"] .pet-letter.teal,
+html[data-theme="dark"] .step-num{background:var(--tint-blue);color:var(--navy-text)}
+html[data-theme="dark"] .insight-num.purple{color:#a493e0}
+html[data-theme="dark"] .insight-num.green{color:#43c586}
+/* gradient bands */
+html[data-theme="dark"] .hero{background:linear-gradient(180deg,#101a2e 0%,var(--bg) 82%)}
+html[data-theme="dark"] .hero-navy{background:linear-gradient(180deg,var(--bg-sky) 0%,var(--bg) 85%)}
+html[data-theme="dark"] .cta-band{background:linear-gradient(180deg,var(--bg),var(--bg-sky))}
+html[data-theme="dark"] .final{background:linear-gradient(180deg,var(--surface),var(--bg-sky))}
+/* status / callout panels */
+html[data-theme="dark"] .verdict.check{background:#14301d;border-color:#2f5d3a}
+html[data-theme="dark"] .verdict.check b{color:#7fd48a}
+html[data-theme="dark"] .verdict.warn{background:#38300f;border-color:#6b5d2a}
+html[data-theme="dark"] .verdict.warn b{color:#eec25e}
+html[data-theme="dark"] .fc-callout-warn{background:#3a1f16;border-color:#7a4630}
+html[data-theme="dark"] .pc-gap-hard{background:#3a1f16;border-color:#7a4630}
+html[data-theme="dark"] .fc-callout-key,
+html[data-theme="dark"] .fc-disclaimer,
+html[data-theme="dark"] .pc-disclaimer,
+html[data-theme="dark"] .pc-gap{border-color:#6b5d2a}
+html[data-theme="dark"] .pc-error{background:#3a1f16;border-color:#7a4630;color:#f2b8ab}
+html[data-theme="dark"] .pc-selmsg{color:var(--gold)}
+html[data-theme="dark"] .pc-steps-bar li.done .pc-step-n{border-color:#6b5d2a}
+/* form fields */
+html[data-theme="dark"] .form input,
+html[data-theme="dark"] .form select,
+html[data-theme="dark"] .form textarea,
+html[data-theme="dark"] .fc-field select,
+html[data-theme="dark"] .pc-field select,
+html[data-theme="dark"] .pc-vfield input,
+html[data-theme="dark"] .sf-controls select,
+html[data-theme="dark"] .sf-controls input{background-color:var(--field);border-color:var(--field-line);color:var(--ink)}
+html[data-theme="dark"] .form select,
+html[data-theme="dark"] .fc-field select,
+html[data-theme="dark"] .pc-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%238db9ec' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+/* chat widget (self-injected by assets/js/chatbot.js) */
+html[data-theme="dark"] .dg-chat-panel{background:var(--surface);border-color:var(--line)}
+html[data-theme="dark"] .dg-chat-body{background:#0e1626}
+html[data-theme="dark"] .dg-msg.bot{background:var(--surface-2);color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .dg-msg a{color:var(--navy-text)}
+html[data-theme="dark"] .dg-chip{background:var(--surface-2);color:var(--ink)}
+html[data-theme="dark"] .dg-emailbox{background:var(--surface-2);border-color:var(--line)}
+html[data-theme="dark"] .dg-emailbox label{color:var(--ink-2)}
+html[data-theme="dark"] .dg-chat-input{background:var(--surface);border-top-color:var(--line)}
+
+/* ================= BLUE ================= */
+html[data-theme="blue"]{
+  color-scheme:light;
+  --bg:#e6eef9;
+  --bg-soft:#d8e4f4;
+  --bg-sky:#cfdff2;
+  --ink:#0d2038;
+  --ink-2:#2b435f;
+  --muted:#48617e;
+  --line:#b7cde8;
+  --gold:#7a5c14;
+  --surface:#fff;
+  --surface-2:#fff;
+  --field:#fff;
+  --field-line:#b7cde8;
+  --header-bg:rgba(244,248,253,.9);
+  --current-bg:#cfdff2;
+  --navy:#0b4ea2;
+  --navy-dark:#073a7c;
+  --navy-text:#0b4ea2;
+  --tint-blue:#dcebfb;
+}
+html[data-theme="blue"] .header-unit{background:var(--header-bg)}
+html[data-theme="blue"] .hero{background:linear-gradient(180deg,#f7fafd 0%,var(--bg) 82%)}
+html[data-theme="blue"] .hero-navy{background:linear-gradient(180deg,var(--bg-sky) 0%,var(--bg) 85%)}
+html[data-theme="blue"] .cta-band{background:linear-gradient(180deg,var(--bg),var(--bg-sky))}
+html[data-theme="blue"] .final{background:linear-gradient(180deg,#ffffff,var(--bg-sky))}
+html[data-theme="blue"] .nav-links a[aria-current="page"],
+html[data-theme="blue"] .nav-group-btn[aria-current="page"]{background:var(--current-bg)}
+html[data-theme="blue"] .bw-table th{background:var(--navy)}
+html[data-theme="blue"] .pet-letter.blue,
+html[data-theme="blue"] .pet-letter.teal,
+html[data-theme="blue"] .step-num{background:var(--tint-blue)}
+html[data-theme="blue"] .col-card.teal-tint{background:#dcebfb}
+
+/* Printed reports always render in the Light palette */
+@media print{
+  html[data-theme="dark"],html[data-theme="blue"]{
+    --bg:#fff;--bg-soft:#edf1f5;--bg-sky:#eef2f7;
+    --ink:#15222d;--ink-2:#3f4d59;--muted:#4e5a64;--line:#dde4ea;
+    --gold:#7f6218;--gold-bright:#c9a227;--gold-brand:#b08d3e;--gold-soft:#faf3dc;
+    --navy:#0a2f5c;--navy-dark:#071f3d;
+    --surface:#fff;--surface-2:#fff;--field:#fff;--field-line:#c9d2dc;
+    --navy-text:#0a2f5c;--tint-blue:#e8eef5;
+  }
+}
+/* Brand artwork is navy-on-transparent: in Dark it sits on a light
+   plate so the monogram and hero wordmark stay legible */
+html[data-theme="dark"] .brand img{background:#eef2f8;border-radius:8px;padding:3px}
+html[data-theme="dark"] .hero-logo{background:#eef2f8;border-radius:18px;padding:12px 20px}
