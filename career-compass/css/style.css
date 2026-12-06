@@ -246,3 +246,95 @@ table.break td,table.break th{border-bottom:1px solid var(--line);padding:6px 8p
 .cc-progress-fill{height:100%;width:25%;background:var(--navy);border-radius:99px;transition:width .35s ease}
 .cc-progress-label{font-size:13.5px;font-weight:700;color:var(--navy);margin:8px 0 0}
 @media print{.crumbs,.cc-progress-wrap{display:none!important}}
+
+/* ===== Visitor colour themes, 2026-12-06 (Light / Dark / Blue) =====
+   Same system as the main site's assets/css/themes.css, kept local so
+   CareerCompass stays self-contained. Light is the existing design;
+   the head script sets html[data-theme] from localStorage
+   ("bwise-theme") before first paint. Pairs checked to WCAG AA. */
+.themeswitch{display:inline-flex;gap:2px;background:var(--bg-soft);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none;margin-left:10px}
+.themeswitch button{font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:5px 11px;cursor:pointer;min-height:32px}
+.themeswitch button:hover{color:var(--ink)}
+.themeswitch button.active{background:var(--navy);color:#fff}
+.themeswitch button.active:hover{color:#fff}
+@media(max-width:1240px){.themeswitch{margin:8px 0 2px;align-self:flex-start}}
+@media(max-width:600px){.themeswitch button{padding:4px 8px;font-size:11.5px}}
+
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0b1120; --bg-soft:#121b2e; --bg-sky:#16233c;
+  --ink:#eef2f8; --ink-2:#c6d2e2; --muted:#97a8bf; --line:#2b3a55;
+  --gold:#e3bc4f; --gold-bright:#ecc95e; --gold-soft:#292208;
+  --card:#131e33;
+  --surface:#131e33; --surface-2:#182740; --field:#101a2d; --field-line:#3a4f73;
+  --header-bg:rgba(10,16,30,.88); --current-bg:#1e3050; --navy-text:#8db9ec; --tint-blue:#1d2c47;
+}
+html[data-theme="dark"] a{color:var(--navy-text)}
+html[data-theme="dark"] .site-footer a{color:#e8eef5}
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] details.breakdown summary,
+html[data-theme="dark"] .cc-progress-label,
+html[data-theme="dark"] .prov.user_provided,
+html[data-theme="dark"] .link-btn:hover{color:var(--navy-text)}
+html[data-theme="dark"] textarea:focus,
+html[data-theme="dark"] input:focus,
+html[data-theme="dark"] select:focus{outline-color:var(--navy-text)}
+html[data-theme="dark"] .header-unit{background:var(--header-bg)}
+html[data-theme="dark"] .crumbs{background:rgba(10,16,30,.55)}
+html[data-theme="dark"] .tool-header{background:var(--surface)}
+html[data-theme="dark"] .site-header .nav-drop{background:var(--surface-2);box-shadow:0 18px 44px rgba(0,0,0,.5)}
+html[data-theme="dark"] .site-header .nav-toggle{background:var(--surface)}
+html[data-theme="dark"] .site-header .nav-links a[aria-current="page"]{background:var(--current-bg);color:var(--navy-text)}
+@media(max-width:1240px){html[data-theme="dark"] .site-header .nav-links{background:var(--surface)}}
+html[data-theme="dark"] .hp,
+html[data-theme="dark"] .country,
+html[data-theme="dark"] .tab,
+html[data-theme="dark"] .sum-mod,
+html[data-theme="dark"] .item,
+html[data-theme="dark"] .task,
+html[data-theme="dark"] .btn.ghost,
+html[data-theme="dark"] .save-btn,
+html[data-theme="dark"] .bw-faq details{background:var(--surface)}
+html[data-theme="dark"] .bw-faq details{border-color:var(--line)}
+html[data-theme="dark"] .bw-faq p{color:var(--ink-2)}
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] .fld input,
+html[data-theme="dark"] .fld select,
+html[data-theme="dark"] .gate-row input,
+html[data-theme="dark"] .task select{background-color:var(--field);border-color:var(--field-line);color:var(--ink)}
+html[data-theme="dark"] .fld select,
+html[data-theme="dark"] .task select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%238db9ec' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+html[data-theme="dark"] .drop{background:var(--bg-sky)}
+html[data-theme="dark"] .gate{background:linear-gradient(180deg,var(--surface),var(--bg-soft))}
+html[data-theme="dark"] .step-no,
+html[data-theme="dark"] .cc-progress,
+html[data-theme="dark"] .task .prio{background:var(--tint-blue)}
+html[data-theme="dark"] .task .prio{color:var(--navy-text)}
+html[data-theme="dark"] .sample-banner{color:var(--gold);border-bottom-color:#6b5d2a}
+html[data-theme="dark"] .consent{border-color:#6b5d2a}
+html[data-theme="dark"] .err{color:#ff9a8a}
+html[data-theme="dark"] .limit{color:var(--gold)}
+
+html[data-theme="blue"]{
+  color-scheme:light;
+  --bg:#e6eef9; --bg-soft:#d8e4f4; --bg-sky:#cfdff2;
+  --ink:#0d2038; --ink-2:#2b435f; --muted:#48617e; --line:#b7cde8;
+  --gold:#7a5c14; --navy:#0b4ea2; --navy-dark:#073a7c;
+  --current-bg:#cfdff2; --tint-blue:#dcebfb;
+}
+html[data-theme="blue"] .site-footer{background:var(--navy)}
+html[data-theme="blue"] .site-header .nav-links a[aria-current="page"]{background:var(--current-bg)}
+html[data-theme="blue"] .step-no,
+html[data-theme="blue"] .cc-progress,
+html[data-theme="blue"] .task .prio{background:var(--tint-blue)}
+
+@media print{
+  html[data-theme="dark"],html[data-theme="blue"]{
+    --bg:#fff;--bg-soft:#edf1f5;--bg-sky:#eef2f7;
+    --ink:#15222d;--ink-2:#3f4d59;--muted:#4e5a64;--line:#dde4ea;
+    --gold:#7f6218;--gold-bright:#c9a227;--gold-soft:#faf3dc;
+    --navy:#0a2f5c;--navy-dark:#071f3d;--card:#ffffff;
+  }
+}
+html[data-theme="dark"] .site-header .brand img{background:#eef2f8;border-radius:8px;padding:3px}
+html[data-theme="blue"] .foot-meta{color:#cfe0f2}
