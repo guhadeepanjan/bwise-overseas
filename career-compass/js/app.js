@@ -5,7 +5,7 @@
  * uploaded; the extracted profile is kept only in this browser's local
  * storage after consent + confirmation, and "Delete my data" removes it.
  * The full report is gated by email verification: codes are issued and
- * checked by BWise Overseas' Supabase email + OTP service — the same
+ * checked by the BWise email-verification service — the same
  * service and pattern as the Relocation Assessment (DECISIONS.md #5).
  */
 (function () {
@@ -280,37 +280,35 @@
   }
 
   // ------------------------------------------------- email verification (OTP)
-  /* Codes are issued and checked directly by BWise Overseas' Supabase
-     project "the BWise email-verification project" — the same service and pattern as the
-     Relocation Assessment (pathway-check). The key below is the project's
-     public (publishable) key, designed to be embedded in web pages. The
-     session returned on success is used only to open the full report in
-     this page — it is not stored. If the service cannot be reached, the
-     gate says so plainly and directs the reader to
-     inquiry@bwiseoverseas.com. Success is never simulated. */
+  /* Codes are issued and checked by the BWise email-verification
+     service — the same service and pattern as the Relocation
+     Assessment (pathway-check). Codes are six digits and valid for
+     ten minutes. The token returned on success is used only to open
+     the full report in this page — it is not stored. If the service
+     cannot be reached, the gate says so plainly and directs the
+     reader to inquiry@bwiseoverseas.com. Success is never
+     simulated. */
   var CC_OTP = {
     enabled: true,
-    serviceUrl: "https://axlprlhbmzeinkbppjrb.supabase.co",
-    publicKey: "sb_publishable_8Dc0Bdsc0mvTTvQHRxV4Wg_0dxSDb4R",
+    serviceUrl: "https://bwise-otp.guhadeepanjan.workers.dev",
+    tool: "career-compass",
     codeLength: 6,
     resendSeconds: 60,
-    otpExpirySeconds: 3600
+    otpExpirySeconds: 600
   };
   var OTP_UNAVAILABLE = "Email verification is temporarily unavailable. Please reach us through our contact page and we will help you directly.";
   var GATE = { state: "idle", email: "", sentAt: 0, resendTimer: null, resendLeft: 0 };
 
   function otpConfigured() {
-    return !!(CC_OTP.enabled && CC_OTP.serviceUrl && CC_OTP.publicKey);
+    return !!(CC_OTP.enabled && CC_OTP.serviceUrl);
   }
   function otpHeaders() {
     return {
       "Content-Type": "application/json",
-      "Accept": "application/json",
-      "apikey": CC_OTP.publicKey,
-      "Authorization": "Bearer " + CC_OTP.publicKey
+      "Accept": "application/json"
     };
   }
-  /* Supabase reports a wrong code and a lapsed code the same way (an
+  /* The service reports a wrong code and a lapsed code the same way (an
      "otp_expired" refusal). While the code we sent is still inside its
      validity window, a refusal can only mean the digits did not match,
      so the two states are told apart by timing. */
@@ -368,7 +366,7 @@
     GATE.state = "sending";
     fetch(CC_OTP.serviceUrl + "/auth/v1/otp", {
       method: "POST", headers: otpHeaders(),
-      body: JSON.stringify({ email: email, create_user: true })
+      body: JSON.stringify({ email: email, create_user: true, tool: CC_OTP.tool })
     })
       .then(function (r) {
         btn.disabled = false; btn.textContent = "Send my code";
@@ -381,6 +379,10 @@
           gateMsg("We have sent a six-digit code to " + email + ". Codes remain valid for a short period only, so please enter it promptly.");
           startResendCountdown();
           $("otpInput").focus();
+        } else if (r.status === 429) {
+          GATE.state = "idle";
+          gateMsg("");
+          gateErr("A code was sent to this address very recently. Please wait a minute, then request a new code.");
         } else if (r.status >= 500) {
           GATE.state = "unavailable";
           gateMsg("");
@@ -417,7 +419,7 @@
     GATE.state = "verifying";
     fetch(CC_OTP.serviceUrl + "/auth/v1/verify", {
       method: "POST", headers: otpHeaders(),
-      body: JSON.stringify({ email: email, token: code, type: "email" })
+      body: JSON.stringify({ email: email, token: code, type: "email", tool: CC_OTP.tool })
     })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (res) {
