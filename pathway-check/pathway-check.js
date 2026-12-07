@@ -21,27 +21,26 @@
   var MAX_COUNTRIES = 2;
 
   /* ================================================================
-     EMAIL VERIFICATION (ONE-TIME CODE) — SUPABASE AUTH
+     EMAIL VERIFICATION (ONE-TIME CODE) — BWISE SERVICE
      The detailed assessment opens only after the visitor confirms
      their email address with a six-digit code. Codes are issued
-     and checked directly by the Supabase project
-     "the BWise email-verification project" (email provider; 6-digit codes; the
-     session returned on success is used only to open the detailed
-     view in this page — it is not stored):
-       send    POST /auth/v1/otp     { email, create_user: true }
-       verify  POST /auth/v1/verify  { email, token, type: "email" }
-     The key below is the project's public (publishable) key,
-     designed to be embedded in web pages. If the service cannot
-     be reached, the page says so plainly and directs the reader
-     to inquiry@bwiseoverseas.com. It never simulates success.
+     and checked by the BWise email-verification service (6-digit
+     codes, valid for ten minutes; the token returned on success
+     is used only to open the detailed view in this page — it is
+     not stored):
+       send    POST /auth/v1/otp     { email, create_user: true, tool }
+       verify  POST /auth/v1/verify  { email, token, type: "email", tool }
+     If the service cannot be reached, the page says so plainly
+     and directs the reader to inquiry@bwiseoverseas.com. It
+     never simulates success.
      ================================================================ */
   var PC_OTP = {
     enabled: true,
-    serviceUrl: "https://axlprlhbmzeinkbppjrb.supabase.co",
-    publicKey: "sb_publishable_8Dc0Bdsc0mvTTvQHRxV4Wg_0dxSDb4R",
+    serviceUrl: "https://bwise-otp.guhadeepanjan.workers.dev",
+    tool: "pathway-check",
     codeLength: 6,
     resendSeconds: 60,
-    otpExpirySeconds: 3600
+    otpExpirySeconds: 600
   };
   var OTP_UNAVAILABLE = "Email verification is temporarily unavailable, so the detailed assessment cannot be opened online at the moment. Please reach us through our contact page, tell us the countries you selected, and we will take you through them personally.";
 
@@ -489,17 +488,15 @@
 
   /* ---------- email verification ---------- */
   function otpConfigured() {
-    return !!(PC_OTP.enabled && PC_OTP.serviceUrl && PC_OTP.publicKey);
+    return !!(PC_OTP.enabled && PC_OTP.serviceUrl);
   }
   function otpHeaders() {
     return {
       "Content-Type": "application/json",
-      "Accept": "application/json",
-      "apikey": PC_OTP.publicKey,
-      "Authorization": "Bearer " + PC_OTP.publicKey
+      "Accept": "application/json"
     };
   }
-  /* Supabase reports a wrong code and a lapsed code the same way
+  /* The service reports a wrong code and a lapsed code the same way
      (an "otp_expired" refusal). While the code we sent is still
      inside its validity window, a refusal can only mean the digits
      did not match, so the two states are told apart by timing. */
@@ -546,7 +543,7 @@
     OTP.state = "sending";
     fetch(PC_OTP.serviceUrl + "/auth/v1/otp", {
       method: "POST", headers: otpHeaders(),
-      body: JSON.stringify({ email: email, create_user: true })
+      body: JSON.stringify({ email: email, create_user: true, tool: PC_OTP.tool })
     })
       .then(function (r) {
         btn.disabled = false; btn.textContent = "Send verification code";
@@ -557,6 +554,9 @@
           vmsg("We have sent a six-digit code to " + email + ". Codes remain valid for a short period only, so please enter it promptly.");
           startResendCountdown();
           var code = el("pc-v-code"); if (code) code.focus();
+        } else if (r.status === 429) {
+          OTP.state = "idle";
+          vmsg("A code was sent to this address very recently. Please wait a minute, then request a new code.");
         } else if (r.status >= 500) {
           OTP.state = "unavailable";
           vmsg(OTP_UNAVAILABLE);
@@ -586,7 +586,7 @@
     OTP.state = "verifying";
     fetch(PC_OTP.serviceUrl + "/auth/v1/verify", {
       method: "POST", headers: otpHeaders(),
-      body: JSON.stringify({ email: email, token: code, type: "email" })
+      body: JSON.stringify({ email: email, token: code, type: "email", tool: PC_OTP.tool })
     })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (res) {
