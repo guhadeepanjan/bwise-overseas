@@ -21,26 +21,27 @@
   var MAX_COUNTRIES = 2;
 
   /* ================================================================
-     EMAIL VERIFICATION (ONE-TIME CODE) — BWISE SERVICE
+     EMAIL VERIFICATION (ONE-TIME CODE) — SUPABASE AUTH
      The detailed assessment opens only after the visitor confirms
      their email address with a six-digit code. Codes are issued
-     and checked by the BWise email-verification service (6-digit
-     codes, valid for ten minutes; the token returned on success
-     is used only to open the detailed view in this page — it is
-     not stored):
-       send    POST /auth/v1/otp     { email, create_user: true, tool }
-       verify  POST /auth/v1/verify  { email, token, type: "email", tool }
-     If the service cannot be reached, the page says so plainly
-     and directs the reader to inquiry@bwiseoverseas.com. It
-     never simulates success.
+     and checked directly by the Supabase project
+     "the BWise email-verification project" (email provider; 6-digit codes; the
+     session returned on success is used only to open the detailed
+     view in this page — it is not stored):
+       send    POST /auth/v1/otp     { email, create_user: true }
+       verify  POST /auth/v1/verify  { email, token, type: "email" }
+     The key below is the project's public (publishable) key,
+     designed to be embedded in web pages. If the service cannot
+     be reached, the page says so plainly and directs the reader
+     to inquiry@bwiseoverseas.com. It never simulates success.
      ================================================================ */
   var PC_OTP = {
     enabled: true,
-    serviceUrl: "https://bwise-otp.guhadeepanjan.workers.dev",
-    tool: "pathway-check",
+    serviceUrl: "https://axlprlhbmzeinkbppjrb.supabase.co",
+    publicKey: "sb_publishable_8Dc0Bdsc0mvTTvQHRxV4Wg_0dxSDb4R",
     codeLength: 6,
     resendSeconds: 60,
-    otpExpirySeconds: 600
+    otpExpirySeconds: 3600
   };
   var OTP_UNAVAILABLE = "Email verification is temporarily unavailable, so the detailed assessment cannot be opened online at the moment. Please reach us through our contact page, tell us the countries you selected, and we will take you through them personally.";
 
@@ -362,10 +363,10 @@
     var h = '<article class="pc-card pc-card-' + e.verdict + '">';
     h += "<header>" + badge(e.verdict) + "<h4>" + esc(r.name) + "</h4><p class=\"pc-who\">" + esc(r.who_for) + "</p></header>";
     if (e.verdict === "unavailable") {
-      h += '<div class="pc-gap pc-gap-hard">' + esc(e.notes.join(" ")) + "</div>";
+      h += '<div class="pc-gap pc-gap-hard">' + esc(e.notes.join(" ")) + '<p style="margin:8px 0 0"><a href="../contact.html?context=' + encodeURIComponent("Route data gap in Relocation Assessment: " + r.name) + '">Ask us about this route</a> — tell us your situation and we will check the official source.</p></div>';
     } else {
       if (e.hard.length) h += '<div class="pc-gap pc-gap-hard"><b>What stands in the way:</b><ul>' + e.hard.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>";
-      if (e.gaps.length) h += '<div class="pc-gap"><b>Points to resolve:</b><ul>' + e.gaps.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>";
+      if (e.gaps.length) h += '<div class="pc-gap"><b>Points to resolve:</b><ul>' + e.gaps.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + '</ul><p style="margin:8px 0 0"><a href="../contact.html?context=' + encodeURIComponent("Route data gap in Relocation Assessment: " + r.name) + '">Ask us about a point this route leaves open</a></p></div>';
       if (e.notes.length) h += '<div class="pc-note">' + e.notes.map(esc).join(" ") + "</div>";
     }
     h += '<div class="pc-facts">';
@@ -488,15 +489,17 @@
 
   /* ---------- email verification ---------- */
   function otpConfigured() {
-    return !!(PC_OTP.enabled && PC_OTP.serviceUrl);
+    return !!(PC_OTP.enabled && PC_OTP.serviceUrl && PC_OTP.publicKey);
   }
   function otpHeaders() {
     return {
       "Content-Type": "application/json",
-      "Accept": "application/json"
+      "Accept": "application/json",
+      "apikey": PC_OTP.publicKey,
+      "Authorization": "Bearer " + PC_OTP.publicKey
     };
   }
-  /* The service reports a wrong code and a lapsed code the same way
+  /* Supabase reports a wrong code and a lapsed code the same way
      (an "otp_expired" refusal). While the code we sent is still
      inside its validity window, a refusal can only mean the digits
      did not match, so the two states are told apart by timing. */
@@ -543,7 +546,7 @@
     OTP.state = "sending";
     fetch(PC_OTP.serviceUrl + "/auth/v1/otp", {
       method: "POST", headers: otpHeaders(),
-      body: JSON.stringify({ email: email, create_user: true, tool: PC_OTP.tool })
+      body: JSON.stringify({ email: email, create_user: true })
     })
       .then(function (r) {
         btn.disabled = false; btn.textContent = "Send verification code";
@@ -554,9 +557,6 @@
           vmsg("We have sent a six-digit code to " + email + ". Codes remain valid for a short period only, so please enter it promptly.");
           startResendCountdown();
           var code = el("pc-v-code"); if (code) code.focus();
-        } else if (r.status === 429) {
-          OTP.state = "idle";
-          vmsg("A code was sent to this address very recently. Please wait a minute, then request a new code.");
         } else if (r.status >= 500) {
           OTP.state = "unavailable";
           vmsg(OTP_UNAVAILABLE);
@@ -586,7 +586,7 @@
     OTP.state = "verifying";
     fetch(PC_OTP.serviceUrl + "/auth/v1/verify", {
       method: "POST", headers: otpHeaders(),
-      body: JSON.stringify({ email: email, token: code, type: "email", tool: PC_OTP.tool })
+      body: JSON.stringify({ email: email, token: code, type: "email" })
     })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (res) {

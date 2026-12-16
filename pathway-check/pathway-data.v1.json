@@ -34,8 +34,16 @@
           },
           "pr_path": "Direct permanent residence. PR retention: 730 days physically in Canada in each 5-year period. Citizenship: 1,095 days in 5 years.",
           "obstacles": "No fixed CRS cut-off — competitiveness depends on the draw; general draws have run well above most applicants' scores. Category-based rounds favour specific sectors (e.g. healthcare, French speakers).",
-          "next_steps": ["Get an ECA for your highest qualification", "Take an approved English/French test and target CLB 9+ for CRS competitiveness", "Check your CRS with the official IRCC calculator", "Create an Express Entry profile if you meet the 67-point grid", "Prepare proof of funds at the current table value"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"],
+          "next_steps": [
+            "Get an ECA for your highest qualification",
+            "Take an approved English/French test and target CLB 9+ for CRS competitiveness",
+            "Check your CRS with the official IRCC calculator",
+            "Create an Express Entry profile if you meet the 67-point grid",
+            "Prepare proof of funds at the current table value"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -54,7 +62,7 @@
             "occupation_list_required": "TEER 0, 1, 2 or 3; experience must be in Canada",
             "notes": "Requires prior Canadian work experience — not open to applicants who have never worked in Canada."
           },
-          "fees": "UNVERIFIED in v1 research pass — check IRCC fee list before publishing",
+          "fees": "CAD 1,590 including Right of Permanent Residence Fee (CAD 990 processing + CAD 600 RPRF; IRCC fee list in force since 30 April 2026, re-verified 17 December 2026)",
           "family": {
             "spouse": "Yes, included in PR application with full work rights as PR",
             "spouse_work": "Yes, as permanent resident",
@@ -63,8 +71,15 @@
           },
           "pr_path": "Direct permanent residence. PR retention 730 days/5 years; citizenship 1,095 days/5 years.",
           "obstacles": "Only useful after a period of authorised Canadian work (e.g. PGWP or employer work permit) — not a first-entry route from India.",
-          "next_steps": ["Confirm your Canadian experience is in a TEER 0–3 occupation", "Take the language test at the right CLB level for your TEER", "Enter the Express Entry pool under CEC", "Keep Canadian employment records and pay slips as evidence"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"],
+          "next_steps": [
+            "Confirm your Canadian experience is in a TEER 0–3 occupation",
+            "Take the language test at the right CLB level for your TEER",
+            "Enter the Express Entry pool under CEC",
+            "Keep Canadian employment records and pay slips as evidence"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -83,7 +98,7 @@
             "occupation_list_required": "Eligible skilled trades groups only",
             "notes": "needs_job_offer is true UNLESS the applicant holds a Canadian certificate of qualification in the trade instead."
           },
-          "fees": "UNVERIFIED in v1 research pass — check IRCC fee list before publishing",
+          "fees": "CAD 1,590 including Right of Permanent Residence Fee (CAD 990 processing + CAD 600 RPRF; IRCC fee list in force since 30 April 2026, re-verified 17 December 2026)",
           "family": {
             "spouse": "Yes, included in PR application",
             "spouse_work": "Yes, as permanent resident",
@@ -92,8 +107,15 @@
           },
           "pr_path": "Direct permanent residence. PR retention 730 days/5 years; citizenship 1,095 days/5 years.",
           "obstacles": "The Canadian certificate of qualification is hard to obtain from overseas; most overseas applicants realistically need the 1-year Canadian job offer first.",
-          "next_steps": ["Check your trade is in an eligible FSTP group", "Decide between the job-offer route and a provincial certificate of qualification", "Take the language test (CLB 5/4 thresholds)", "Enter the Express Entry pool under FSTP"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"],
+          "next_steps": [
+            "Check your trade is in an eligible FSTP group",
+            "Decide between the job-offer route and a provincial certificate of qualification",
+            "Take the language test (CLB 5/4 thresholds)",
+            "Enter the Express Entry pool under FSTP"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -112,7 +134,7 @@
             "occupation_list_required": "Varies by province/stream",
             "notes": "Checker must branch to the specific province/stream before testing any numeric criterion."
           },
-          "fees": "UNVERIFIED generically — provinces charge their own nomination fees on top of federal fees",
+          "fees": "Federal stage: CAD 1,590 including Right of Permanent Residence Fee (CAD 990 processing + CAD 600 RPRF; IRCC fee list in force since 30 April 2026, re-verified 17 December 2026). Provincial nomination fees are charged separately by each province.",
           "family": {
             "spouse": "Yes, included in PR application",
             "spouse_work": "Yes, as permanent resident",
@@ -121,8 +143,15 @@
           },
           "pr_path": "Permanent residence via nomination + federal approval. Must genuinely intend to live in the nominating province.",
           "obstacles": "Streams open and close quickly; many require a provincial job offer or prior provincial ties. Choosing a province is a real commitment, not a back door to another province.",
-          "next_steps": ["Pick provinces where your occupation is in demand", "Check whether the stream is Express Entry-aligned", "Review the stream guide for job-offer and language rules before applying", "Apply to the province, then complete the federal stage after nomination"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"],
+          "next_steps": [
+            "Pick provinces where your occupation is in demand",
+            "Check whether the stream is Express Entry-aligned",
+            "Review the stream guide for job-offer and language rules before applying",
+            "Apply to the province, then complete the federal stage after nomination"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -141,7 +170,7 @@
             "occupation_list_required": "TEER 0–4 with a designated Atlantic employer",
             "notes": "Employer must be designated by the Atlantic province before the offer counts."
           },
-          "fees": "UNVERIFIED in v1 research pass — check IRCC fee list before publishing",
+          "fees": "CAD 1,590 including Right of Permanent Residence Fee (CAD 990 processing + CAD 600 RPRF; IRCC fee list in force since 30 April 2026, re-verified 17 December 2026)",
           "family": {
             "spouse": "Yes, included in PR application",
             "spouse_work": "Yes, as permanent resident",
@@ -150,8 +179,15 @@
           },
           "pr_path": "Direct permanent residence with provincial endorsement.",
           "obstacles": "Depends entirely on finding a designated employer in a smaller regional labour market; fewer openings than national programs.",
-          "next_steps": ["Search the designated-employer lists for the four Atlantic provinces", "Secure a qualifying full-time offer", "Complete a settlement plan with a designated settlement service provider", "Get provincial endorsement, then apply to IRCC for PR"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration.html"],
+          "next_steps": [
+            "Search the designated-employer lists for the four Atlantic provinces",
+            "Secure a qualifying full-time offer",
+            "Complete a settlement plan with a designated settlement service provider",
+            "Get provincial endorsement, then apply to IRCC for PR"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -170,7 +206,7 @@
             "occupation_list_required": "Priority occupations set by each participating community",
             "notes": "Program closes 1 Jan 2027 — treat as time-critical and re-verify before presenting as live."
           },
-          "fees": "UNVERIFIED in v1 research pass — check IRCC fee list before publishing",
+          "fees": "CAD 1,590 including Right of Permanent Residence Fee (CAD 990 processing + CAD 600 RPRF; IRCC fee list in force since 30 April 2026, re-verified 17 December 2026)",
           "family": {
             "spouse": "Yes, included in PR application",
             "spouse_work": "Yes, as permanent resident",
@@ -179,8 +215,15 @@
           },
           "pr_path": "Direct permanent residence with community recommendation.",
           "obstacles": "Closing 1 Jan 2027; small number of communities and designated employers; must genuinely intend to live in the community.",
-          "next_steps": ["Check the participating communities and their priority occupations", "Apply to designated employers in those communities", "Get the community recommendation", "Apply to IRCC before the pilot closes"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-community-immigration-pilot.html"],
+          "next_steps": [
+            "Check the participating communities and their priority occupations",
+            "Apply to designated employers in those communities",
+            "Get the community recommendation",
+            "Apply to IRCC before the pilot closes"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-community-immigration-pilot.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -199,7 +242,7 @@
             "occupation_list_required": null,
             "notes": "PAUSED 30 Jun 2026 — checker must return 'not currently available'."
           },
-          "fees": "UNVERIFIED in v1 research pass",
+          "fees": "CAD 2,495 including Right of Permanent Residence Fee (CAD 1,895 business-class processing + CAD 600 RPRF; IRCC fee list, re-verified 17 December 2026). Program paused — see requirements.",
           "family": {
             "spouse": "Included in PR application when program operates",
             "spouse_work": "As permanent resident",
@@ -208,8 +251,14 @@
           },
           "pr_path": "Direct permanent residence when operating.",
           "obstacles": "Program paused; historically very long processing and peer-review of designated-organisation deals.",
-          "next_steps": ["Do not plan around this route while paused", "Monitor IRCC for the successor entrepreneur program", "Consider PNP entrepreneur streams in the meantime"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html"],
+          "next_steps": [
+            "Do not plan around this route while paused",
+            "Monitor IRCC for the successor entrepreneur program",
+            "Consider PNP entrepreneur streams in the meantime"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -228,7 +277,7 @@
             "occupation_list_required": "Cultural activities or athletics occupations only",
             "notes": "PAUSED indefinitely since 30 Apr 2024 — checker must return 'not currently available'."
           },
-          "fees": "UNVERIFIED in v1 research pass",
+          "fees": "CAD 2,495 including Right of Permanent Residence Fee (CAD 1,895 processing + CAD 600 RPRF; IRCC fee list, re-verified 17 December 2026). Program paused — see requirements.",
           "family": {
             "spouse": "Included in PR application when program operates",
             "spouse_work": "As permanent resident",
@@ -237,8 +286,13 @@
           },
           "pr_path": "Direct permanent residence when operating.",
           "obstacles": "Paused indefinitely with no announced reopening; historically multi-year processing.",
-          "next_steps": ["Do not plan around this route while paused", "Consider Express Entry or PNP instead"],
-          "sources": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/self-employed.html"],
+          "next_steps": [
+            "Do not plan around this route while paused",
+            "Consider Express Entry or PNP instead"
+          ],
+          "sources": [
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/self-employed.html"
+          ],
           "verified": "2026-11-12"
         }
       ]
@@ -272,8 +326,16 @@
           },
           "pr_path": "Direct permanent residence. Citizenship generally after 4 years' residence including the last 12 months as a permanent resident.",
           "obstacles": "Invitation rounds are competitive and occupation-dependent; popular occupations (ICT, accounting, engineering) need high points (often 85+). Skills assessment processing adds months before the EOI can compete.",
-          "next_steps": ["Check your occupation is on the skilled list and identify its assessing authority", "Complete the skills assessment", "Take an English test — aim for Superior English (IELTS 8) for maximum points", "Submit an EOI in SkillSelect", "Lodge the visa application within 60 days of invitation"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189"],
+          "next_steps": [
+            "Check your occupation is on the skilled list and identify its assessing authority",
+            "Complete the skills assessment",
+            "Take an English test — aim for Superior English (IELTS 8) for maximum points",
+            "Submit an EOI in SkillSelect",
+            "Lodge the visa application within 60 days of invitation"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -301,8 +363,16 @@
           },
           "pr_path": "Direct permanent residence, with a moral (non-legal) expectation to live in the nominating state for the first period. Citizenship: 4 years incl. last 12 months as PR.",
           "obstacles": "State programs open/close and change criteria through the year; nomination places are capped per state per year.",
-          "next_steps": ["Compare state lists for your occupation", "Complete skills assessment and English test", "Submit EOI selecting the state(s)", "Apply for state nomination when invited by the state", "Lodge the visa after nomination is approved"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"],
+          "next_steps": [
+            "Compare state lists for your occupation",
+            "Complete skills assessment and English test",
+            "Submit EOI selecting the state(s)",
+            "Apply for state nomination when invited by the state",
+            "Lodge the visa after nomination is approved"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -330,8 +400,15 @@
           },
           "pr_path": "PR via subclass 191 after 3 years in regional Australia meeting the income condition. Citizenship thereafter under the usual 4-year rule.",
           "obstacles": "Three extra years before PR versus 189/190; employment must genuinely be regional; 191 income evidence is scrutinised.",
-          "next_steps": ["Check the broader 491 occupation list and state criteria", "Complete skills assessment and English test", "Submit EOI for state nomination or family sponsorship", "Plan for 3 years of regional work before the 191 application"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"],
+          "next_steps": [
+            "Check the broader 491 occupation list and state criteria",
+            "Complete skills assessment and English test",
+            "Submit EOI for state nomination or family sponsorship",
+            "Plan for 3 years of regional work before the 191 application"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -359,8 +436,15 @@
           },
           "pr_path": "After 2 years working for the sponsor, employer can nominate for the subclass 186 Temporary Residence Transition stream (permanent residence). Citizenship under the usual 4-year rule after PR.",
           "obstacles": "Wholly dependent on finding a sponsoring employer; changing employers requires a new nomination. The 2-year clock for PR runs with the sponsoring employer.",
-          "next_steps": ["Target Australian employers willing to sponsor", "Confirm the role's salary clears AUD 79,423 (or 146,576 for Specialist)", "Employer lodges sponsorship and nomination", "Lodge the 482 application once nominated"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"],
+          "next_steps": [
+            "Target Australian employers willing to sponsor",
+            "Confirm the role's salary clears AUD 79,423 (or 146,576 for Specialist)",
+            "Employer lodges sponsorship and nomination",
+            "Lodge the 482 application once nominated"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -388,8 +472,15 @@
           },
           "pr_path": "Direct permanent residence. Citizenship: 4 years incl. last 12 months as PR.",
           "obstacles": "Employer must be actively and lawfully operating and the position genuine; age-45 limit catches senior professionals who delay.",
-          "next_steps": ["Confirm stream (Direct Entry vs TRT)", "Complete skills assessment if Direct Entry", "Employer lodges nomination", "Lodge the 186 application"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186"],
+          "next_steps": [
+            "Confirm stream (Direct Entry vs TRT)",
+            "Complete skills assessment if Direct Entry",
+            "Employer lodges nomination",
+            "Lodge the 186 application"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -417,8 +508,15 @@
           },
           "pr_path": "PR via subclass 191 after 3 years living/working in regional Australia (income condition for 191 UNVERIFIED).",
           "obstacles": "Regional employer required; provisional status for 3 years before PR eligibility.",
-          "next_steps": ["Find a regional employer willing to sponsor", "Complete skills assessment", "Employer completes sponsorship, certification and nomination steps", "Lodge the 494 application"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-provisional-494"],
+          "next_steps": [
+            "Find a regional employer willing to sponsor",
+            "Complete skills assessment",
+            "Employer completes sponsorship, certification and nomination steps",
+            "Lodge the 494 application"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-provisional-494"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -446,8 +544,15 @@
           },
           "pr_path": "Direct permanent residence. Citizenship: 4 years incl. last 12 months as PR.",
           "obstacles": "Invitation is discretionary and reserved for genuinely eminent profiles; most senior professionals will not meet the 'internationally recognised' bar.",
-          "next_steps": ["Assess your record honestly against 'internationally recognised achievement'", "Secure an Australian nominator with standing in your field", "Submit the National Innovation EOI", "Apply only if invited"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858"],
+          "next_steps": [
+            "Assess your record honestly against 'internationally recognised achievement'",
+            "Secure an Australian nominator with standing in your field",
+            "Submit the National Innovation EOI",
+            "Apply only if invited"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -475,8 +580,14 @@
           },
           "pr_path": "Was provisional-to-PR (subclass 888) for existing holders only.",
           "obstacles": "Closed. Any agent still selling subclass 188 to new applicants is misleading the client.",
-          "next_steps": ["Do not apply — closed to new applicants", "Consider the National Innovation visa (858) if your profile fits", "Consider employer/points routes instead"],
-          "sources": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/business-innovation-and-investment-provisional-188"],
+          "next_steps": [
+            "Do not apply — closed to new applicants",
+            "Consider the National Innovation visa (858) if your profile fits",
+            "Consider employer/points routes instead"
+          ],
+          "sources": [
+            "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/business-innovation-and-investment-provisional-188"
+          ],
           "verified": "2026-11-12"
         }
       ]
@@ -510,8 +621,15 @@
           },
           "pr_path": "Settlement permit after 27 months with German A1, or 21 months with B1. Citizenship generally after 5 years.",
           "obstacles": "Degree comparability is the common bottleneck — start the anabin/ZAB check before applying for jobs. Salary must clear the threshold for your exact category, not approximately.",
-          "next_steps": ["Check your degree on anabin; apply to ZAB if not listed", "Secure an offer at/above the correct 2026 threshold", "Employer can optionally run the €411 fast-track procedure", "Apply for the Blue Card visa, then the residence permit on arrival"],
-          "sources": ["https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card"],
+          "next_steps": [
+            "Check your degree on anabin; apply to ZAB if not listed",
+            "Secure an offer at/above the correct 2026 threshold",
+            "Employer can optionally run the €411 fast-track procedure",
+            "Apply for the Blue Card visa, then the residence permit on arrival"
+          ],
+          "sources": [
+            "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -539,8 +657,15 @@
           },
           "pr_path": "Settlement permit after 3 years (2 if German-trained). Citizenship generally after 5 years.",
           "obstacles": "Recognition of the qualification (Anerkennung) can take months and may require adaptation courses, especially for regulated professions.",
-          "next_steps": ["Start recognition of your qualification (anerkennung-in-deutschland.de)", "Secure a matching job offer", "If 45+, check the €55,770/pension rule before accepting terms", "Apply for the work visa"],
-          "sources": ["https://www.make-it-in-germany.com/en/visa-residence/types/work-qualified-professionals"],
+          "next_steps": [
+            "Start recognition of your qualification (anerkennung-in-deutschland.de)",
+            "Secure a matching job offer",
+            "If 45+, check the €55,770/pension rule before accepting terms",
+            "Apply for the work visa"
+          ],
+          "sources": [
+            "https://www.make-it-in-germany.com/en/visa-residence/types/work-qualified-professionals"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -568,8 +693,15 @@
           },
           "pr_path": "Leads to settlement under the skilled-worker rules after the qualifying period (verify exact period for this title before publishing).",
           "obstacles": "The unresolved salary-threshold conflict must be settled before the checker can test salary for this route.",
-          "next_steps": ["Document 2 years' relevant experience from the last 5", "Confirm your home-country qualification is state-recognised", "Secure a German job offer", "Verify the current salary threshold on the primary BAMF source, then apply"],
-          "sources": ["https://www.make-it-in-germany.com/en/visa-residence/types/other"],
+          "next_steps": [
+            "Document 2 years' relevant experience from the last 5",
+            "Confirm your home-country qualification is state-recognised",
+            "Secure a German job offer",
+            "Verify the current salary threshold on the primary BAMF source, then apply"
+          ],
+          "sources": [
+            "https://www.make-it-in-germany.com/en/visa-residence/types/other"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -597,8 +729,15 @@
           },
           "pr_path": "No PR path from the card itself. Once in qualifying employment, switch to Blue Card/§18 titles and their settlement timelines.",
           "obstacles": "One year is short to find a threshold-clearing job; funds must be shown up front; points-door language proof is mandatory.",
-          "next_steps": ["Decide your door: full recognition vs points", "Run the official self-check for points", "Arrange the blocked account", "Apply for the Opportunity Card and job-hunt on arrival (20 hrs/week part-time allowed)"],
-          "sources": ["https://www.make-it-in-germany.com/en/visa-residence/opportunity-card"],
+          "next_steps": [
+            "Decide your door: full recognition vs points",
+            "Run the official self-check for points",
+            "Arrange the blocked account",
+            "Apply for the Opportunity Card and job-hunt on arrival (20 hrs/week part-time allowed)"
+          ],
+          "sources": [
+            "https://www.make-it-in-germany.com/en/visa-residence/opportunity-card"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -626,8 +765,15 @@
           },
           "pr_path": "After recognition completes, move to a §18 qualified-professional title and its settlement timeline.",
           "obstacles": "Requires an employer willing to carry the recognition process — a smaller pool of employers; A2 German needed before arrival.",
-          "next_steps": ["Reach German A2", "Find an employer offering a recognition partnership", "File the recognition application alongside the visa", "Complete recognition and switch to a §18 title"],
-          "sources": ["https://www.make-it-in-germany.com/en/visa-residence/types/recognition-partnership"],
+          "next_steps": [
+            "Reach German A2",
+            "Find an employer offering a recognition partnership",
+            "File the recognition application alongside the visa",
+            "Complete recognition and switch to a §18 title"
+          ],
+          "sources": [
+            "https://www.make-it-in-germany.com/en/visa-residence/types/recognition-partnership"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -655,8 +801,15 @@
           },
           "pr_path": "UNVERIFIED in v1 pass — re-verify the §21 settlement timeline before publishing.",
           "obstacles": "Discretionary local assessment (foreigners' authority + chamber input); a weak business plan fails even with funds available.",
-          "next_steps": ["Build a business plan addressing the three §21 criteria", "Secure financing evidence", "If 45+, document pension provision", "Apply with the business plan and financing proof"],
-          "sources": ["https://www.make-it-in-germany.com/en/visa-residence/types/setting-up-business"],
+          "next_steps": [
+            "Build a business plan addressing the three §21 criteria",
+            "Secure financing evidence",
+            "If 45+, document pension provision",
+            "Apply with the business plan and financing proof"
+          ],
+          "sources": [
+            "https://www.make-it-in-germany.com/en/visa-residence/types/setting-up-business"
+          ],
           "verified": "2026-11-12"
         }
       ]
@@ -690,8 +843,15 @@
           },
           "pr_path": "Indefinite Leave to Remain after 5 years. Citizenship follows ILR under the usual rules.",
           "obstacles": "No sponsor = no route; the 2025-era salary thresholds (£41,700) price out many mid-level offers; sponsor licence and CoS add employer cost and delay.",
-          "next_steps": ["Apply only to employers on the register of licensed sponsors", "Check your occupation code's going rate before negotiating", "Meet the B2 English requirement with an approved test if needed", "Hold £1,270 for 28 days unless your sponsor certifies maintenance"],
-          "sources": ["https://www.gov.uk/skilled-worker-visa"],
+          "next_steps": [
+            "Apply only to employers on the register of licensed sponsors",
+            "Check your occupation code's going rate before negotiating",
+            "Meet the B2 English requirement with an approved test if needed",
+            "Hold £1,270 for 28 days unless your sponsor certifies maintenance"
+          ],
+          "sources": [
+            "https://www.gov.uk/skilled-worker-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -719,8 +879,15 @@
           },
           "pr_path": "ILR after 3 years (some categories) or 5 years (others) — per-endorser breakdown UNVERIFIED; verify for the specific endorsement before promising 3 years.",
           "obstacles": "Endorsement demands a documented record of exceptional talent/promise; ordinary seniority is not enough.",
-          "next_steps": ["Identify your endorsing body (e.g. Tech Nation's successor arrangements for digital tech, UKRI/academies for research)", "Assemble endorsement evidence — awards, media, recommendation letters", "Apply for endorsement first", "Apply for the visa once endorsed (or immediately if you hold an eligible prize)"],
-          "sources": ["https://www.gov.uk/global-talent"],
+          "next_steps": [
+            "Identify your endorsing body (e.g. Tech Nation's successor arrangements for digital tech, UKRI/academies for research)",
+            "Assemble endorsement evidence — awards, media, recommendation letters",
+            "Apply for endorsement first",
+            "Apply for the visa once endorsed (or immediately if you hold an eligible prize)"
+          ],
+          "sources": [
+            "https://www.gov.uk/global-talent"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -748,8 +915,15 @@
           },
           "pr_path": "NO PR path — cannot extend and time on HPI does not lead to ILR directly. Switch to Skilled Worker or another route whose time counts.",
           "obstacles": "Very few Indian universities appear on the year lists; the 5-year award window excludes most mid-career professionals.",
-          "next_steps": ["Check your university against the list for your graduation year", "Get the Ecctis eligibility verification", "Meet B2 English and the £1,270 maintenance", "Plan your switch route before the 2 years expire"],
-          "sources": ["https://www.gov.uk/high-potential-individual-visa"],
+          "next_steps": [
+            "Check your university against the list for your graduation year",
+            "Get the Ecctis eligibility verification",
+            "Meet B2 English and the £1,270 maintenance",
+            "Plan your switch route before the 2 years expire"
+          ],
+          "sources": [
+            "https://www.gov.uk/high-potential-individual-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -768,7 +942,7 @@
             "occupation_list_required": null,
             "notes": "Endorsing body assesses the idea, not the founder's CV."
           },
-          "fees": "£1,357 applying outside the UK + £1,000 endorsement fee + £500 per endorsing-body meeting; IHS amount not stated on route pages (UNVERIFIED)",
+          "fees": "£1,357 applying outside the UK + £1,000 endorsement fee + £500 per endorsing-body meeting + Immigration Health Surcharge £1,035/year (£3,105 for the 3-year visa) (GOV.UK, verified 17 December 2026)",
           "family": {
             "spouse": "Yes, partner and children as dependants",
             "spouse_work": "Yes, dependants can work",
@@ -777,8 +951,15 @@
           },
           "pr_path": "ILR after 3 years if the business meets the growth criteria (criteria UNVERIFIED — verify before promising).",
           "obstacles": "Endorsement is competitive and idea quality is decisive; secondary employment is restricted (work must be skilled); endorsement meetings carry extra fees.",
-          "next_steps": ["Develop a genuinely new, innovative, scalable concept", "Approach approved endorsing bodies for assessment", "Meet B2 English and hold £1,270 maintenance", "Apply after endorsement is issued"],
-          "sources": ["https://www.gov.uk/innovator-founder-visa"],
+          "next_steps": [
+            "Develop a genuinely new, innovative, scalable concept",
+            "Approach approved endorsing bodies for assessment",
+            "Meet B2 English and hold £1,270 maintenance",
+            "Apply after endorsement is issued"
+          ],
+          "sources": [
+            "https://www.gov.uk/innovator-founder-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -806,27 +987,34 @@
           },
           "pr_path": "ILR after 5 years (if the extension earnings test and other requirements are met).",
           "obstacles": "Very small pool of approved scale-up sponsors; salary/earnings tests apply twice (entry and extension).",
-          "next_steps": ["Look for roles at approved scale-up sponsors", "Check salary against £39,100 and the going rate", "Meet B2 English", "Track PAYE earnings from day one for the extension test"],
-          "sources": ["https://www.gov.uk/scale-up-worker-visa"],
+          "next_steps": [
+            "Look for roles at approved scale-up sponsors",
+            "Check salary against £39,100 and the going rate",
+            "Meet B2 English",
+            "Track PAYE earnings from day one for the extension test"
+          ],
+          "sources": [
+            "https://www.gov.uk/scale-up-worker-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
           "name": "India Young Professionals Scheme (IYPS)",
           "category": "other",
           "who_for": "Indian citizens aged 18–30 who want to live and work in the UK for up to 2 years.",
-          "requirements": "Ballot-only and temporary. Indian citizens aged 18–30. No job offer and no minimum salary. Several specifics are UNVERIFIED in the v1 pass (the dedicated gov.uk page was rate-limited and not retried): fee, IHS, savings figure, degree wording, English requirement, dependant bar — none of these are coded.",
+          "requirements": "Ballot-only and temporary. Indian citizens aged 18–30. No job offer and no minimum salary. Fee, health surcharge and savings figure verified on GOV.UK on 17 December 2026 (see Published fees).",
           "checker": {
             "age_max": 30,
             "needs_job_offer": false,
             "points_system": null,
             "min_language": "UNVERIFIED — do not hard-code",
-            "funds_or_salary_threshold": "UNVERIFIED — savings figure not confirmed",
+            "funds_or_salary_threshold": "£2,530 savings to show (GOV.UK, verified 17 December 2026)",
             "min_education": "UNVERIFIED wording — degree requirement to be confirmed on the route page",
             "min_experience_years": null,
             "occupation_list_required": null,
             "notes": "Age minimum 18 as well as max 30. Ballot entry is required before applying."
           },
-          "fees": "UNVERIFIED — fee and IHS not confirmed in v1 pass",
+          "fees": "£340 application fee + £1,552 Immigration Health Surcharge (total for the 2-year visa) + £2,530 savings to show (GOV.UK, verified 17 December 2026)",
           "family": {
             "spouse": "UNVERIFIED — dependant rules not confirmed in v1 pass; do not promise",
             "spouse_work": "UNVERIFIED",
@@ -835,8 +1023,14 @@
           },
           "pr_path": "NO PR path — maximum 2 years, cannot extend; switch to a qualifying route if eligible.",
           "obstacles": "Ballot luck decides access; strictly age-capped at 30; temporary only.",
-          "next_steps": ["Enter the ballot when it opens (Indian citizens 18–30)", "Verify fee/savings/dependant rules on the gov.uk IYPS page before applying", "Treat it as a 2-year experience route, not a settlement route"],
-          "sources": ["https://www.gov.uk/india-young-professionals-scheme-visa"],
+          "next_steps": [
+            "Enter the ballot when it opens (Indian citizens 18–30)",
+            "Verify fee/savings/dependant rules on the gov.uk IYPS page before applying",
+            "Treat it as a 2-year experience route, not a settlement route"
+          ],
+          "sources": [
+            "https://www.gov.uk/india-young-professionals-scheme-visa"
+          ],
           "verified": "2026-11-12"
         }
       ]
@@ -870,8 +1064,15 @@
           },
           "pr_path": "EP holders may apply for PR via ICA (see PR route). PR is discretionary — no published points system and no salary/residence minimum guarantees it.",
           "obstacles": "COMPASS fails many mid-career applicants on diversity/local-employment criteria controlled by the employer, not the applicant; salary thresholds rise again on 1 Jan 2027.",
-          "next_steps": ["Use MOM's Self-Assessment Tool with your exact age and salary", "Check your COMPASS score with your employer (C3/C4 depend on the firm)", "Confirm the offer clears the threshold for your age band and sector", "Employer/agent applies; budget S$105 + S$225 + S$30"],
-          "sources": ["https://www.mom.gov.sg/passes-and-permits/employment-pass"],
+          "next_steps": [
+            "Use MOM's Self-Assessment Tool with your exact age and salary",
+            "Check your COMPASS score with your employer (C3/C4 depend on the firm)",
+            "Confirm the offer clears the threshold for your age band and sector",
+            "Employer/agent applies; budget S$105 + S$225 + S$30"
+          ],
+          "sources": [
+            "https://www.mom.gov.sg/passes-and-permits/employment-pass"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -899,8 +1100,15 @@
           },
           "pr_path": "S Pass holders are an eligible PR applicant category at ICA, but PR remains discretionary.",
           "obstacles": "Quota and levy make employers selective; salaries usually sit below the family threshold, so this is often a solo move.",
-          "next_steps": ["Confirm the employer has S Pass quota for your sector", "Check the salary against your age band", "Plan family finances on the basis that DPs usually need S$6,000", "Apply via the employer"],
-          "sources": ["https://www.mom.gov.sg/passes-and-permits/s-pass"],
+          "next_steps": [
+            "Confirm the employer has S Pass quota for your sector",
+            "Check the salary against your age band",
+            "Plan family finances on the basis that DPs usually need S$6,000",
+            "Apply via the employer"
+          ],
+          "sources": [
+            "https://www.mom.gov.sg/passes-and-permits/s-pass"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -928,8 +1136,14 @@
           },
           "pr_path": "PEP holders may apply for PR via ICA (discretionary).",
           "obstacles": "The S$22,500/month bar excludes most applicants; non-renewable, so it is a bridge, not a destination.",
-          "next_steps": ["Confirm your fixed salary meets S$22,500/month", "Re-verify duration, unemployment and family rules on the MOM PEP page", "Apply personally (not via an employer)"],
-          "sources": ["https://www.mom.gov.sg/passes-and-permits/personalised-employment-pass"],
+          "next_steps": [
+            "Confirm your fixed salary meets S$22,500/month",
+            "Re-verify duration, unemployment and family rules on the MOM PEP page",
+            "Apply personally (not via an employer)"
+          ],
+          "sources": [
+            "https://www.mom.gov.sg/passes-and-permits/personalised-employment-pass"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -957,8 +1171,15 @@
           },
           "pr_path": "ONE Pass holders may apply for PR via ICA (discretionary).",
           "obstacles": "The S$30,000/month sustained-salary bar is the whole test for most applicants; the achievements route is discretionary.",
-          "next_steps": ["Document 12 consecutive months at ≥ S$30,000 fixed salary, or secure the established-company offer", "Alternatively prepare an achievements portfolio", "Apply to MOM directly", "Do not rely on the Jan 2027 AI/Tech track until it is live"],
-          "sources": ["https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass"],
+          "next_steps": [
+            "Document 12 consecutive months at ≥ S$30,000 fixed salary, or secure the established-company offer",
+            "Alternatively prepare an achievements portfolio",
+            "Apply to MOM directly",
+            "Do not rely on the Jan 2027 AI/Tech track until it is live"
+          ],
+          "sources": [
+            "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -986,8 +1207,15 @@
           },
           "pr_path": "EntrePass holders may apply for PR via ICA (discretionary); renewals depend on business performance.",
           "obstacles": "Most conventional businesses fail the 'innovative/venture-backed' test; renewal milestones (local hiring, business spend) bite from year 2.",
-          "next_steps": ["Check your business against the 5 criteria honestly", "Register (or prepare to register) the ACRA company with ≥30% shareholding", "Prepare the business plan and funding/IP evidence", "Apply to MOM before incorporating if not yet registered"],
-          "sources": ["https://www.mom.gov.sg/passes-and-permits/entrepass"],
+          "next_steps": [
+            "Check your business against the 5 criteria honestly",
+            "Register (or prepare to register) the ACRA company with ≥30% shareholding",
+            "Prepare the business plan and funding/IP evidence",
+            "Apply to MOM before incorporating if not yet registered"
+          ],
+          "sources": [
+            "https://www.mom.gov.sg/passes-and-permits/entrepass"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1015,8 +1243,15 @@
           },
           "pr_path": "This IS permanent residence. Processing generally within 6 months per ICA. Male PRs are subject to National Service obligations (second-generation liability matters for sons).",
           "obstacles": "Approval is discretionary and opaque; many long-serving EP holders are rejected without reasons. National Service liability for sons is a major family consideration.",
-          "next_steps": ["Build the ICA factor profile: stable employment, family rootedness, time in Singapore", "Apply online via ICA e-Service with full family details", "Weigh the National Service implication for sons before applying", "Budget S$100 per applicant plus approval fees"],
-          "sources": ["https://www.ica.gov.sg/reside/PR/apply"],
+          "next_steps": [
+            "Build the ICA factor profile: stable employment, family rootedness, time in Singapore",
+            "Apply online via ICA e-Service with full family details",
+            "Weigh the National Service implication for sons before applying",
+            "Budget S$100 per applicant plus approval fees"
+          ],
+          "sources": [
+            "https://www.ica.gov.sg/reside/PR/apply"
+          ],
           "verified": "2026-11-12"
         }
       ]
@@ -1050,8 +1285,15 @@
           },
           "pr_path": "NO PR path. Residence is employment-linked and renewable; no ordinary citizenship path.",
           "obstacles": "Residence ends with the job; >180 days outside the UAE nullifies residence; no long-term security regardless of years served.",
-          "next_steps": ["Secure a written offer from a licensed UAE employer", "Get educational certificates attested (India + UAE)", "Employer processes entry permit, medical and Emirates ID", "Check your salary against the AED 4,000 family-sponsorship threshold before relocating family"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas"],
+          "next_steps": [
+            "Secure a written offer from a licensed UAE employer",
+            "Get educational certificates attested (India + UAE)",
+            "Employer processes entry permit, medical and Emirates ID",
+            "Check your salary against the AED 4,000 family-sponsorship threshold before relocating family"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1079,8 +1321,15 @@
           },
           "pr_path": "No PR path; 5-year renewable residence. No ordinary citizenship path.",
           "obstacles": "Still contract-dependent despite 'self-sponsored' branding; salary and MoHRE level are tested on the contract, not the offer letter alone.",
-          "next_steps": ["Confirm your MoHRE occupational level is 1–3", "Check your contract salary is ≥ AED 15,000/month", "Prepare attested degree certificate", "Apply via ICP/GDRFA channels"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"],
+          "next_steps": [
+            "Confirm your MoHRE occupational level is 1–3",
+            "Check your contract salary is ≥ AED 15,000/month",
+            "Prepare attested degree certificate",
+            "Apply via ICP/GDRFA channels"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1108,8 +1357,15 @@
           },
           "pr_path": "No PR path; 5-year renewable residence.",
           "obstacles": "Income evidence must come from the freelance activity; the disputed income wording can change eligibility — confirm with ICP before relying on either reading.",
-          "next_steps": ["Obtain the MoHRE freelance permit (or free-zone equivalent)", "Compile 2 years of income evidence", "Confirm the current income-test interpretation with ICP", "Apply for the 5-year Green residence"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"],
+          "next_steps": [
+            "Obtain the MoHRE freelance permit (or free-zone equivalent)",
+            "Compile 2 years of income evidence",
+            "Confirm the current income-test interpretation with ICP",
+            "Apply for the 5-year Green residence"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1137,8 +1393,15 @@
           },
           "pr_path": "No PR path; 5-year renewable residence.",
           "obstacles": "Local licensing and activity approvals decide the case; absence of a published capital threshold means outcomes vary by emirate and activity.",
-          "next_steps": ["Choose the business activity and licensing authority (mainland vs free zone)", "Obtain the trade licence and partner approvals", "Apply for the Green investor residence via ICP", "Do not rely on any agent-quoted 'minimum investment'"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"],
+          "next_steps": [
+            "Choose the business activity and licensing authority (mainland vs free zone)",
+            "Obtain the trade licence and partner approvals",
+            "Apply for the Green investor residence via ICP",
+            "Do not rely on any agent-quoted 'minimum investment'"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1166,8 +1429,15 @@
           },
           "pr_path": "No PR and no citizenship path — but 10-year renewable residence independent of a single employer spell, and exempt from the 180-day absence rule.",
           "obstacles": "The AED 30,000 salary must be the contractual figure; allowances structures that dilute basic pay can cause refusals in practice.",
-          "next_steps": ["Verify your MoHRE level (1 or 2) with your employer", "Confirm contract salary ≥ AED 30,000/month", "Arrange compliant health insurance", "Apply via ICP/GDRFA Golden visa channels"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"],
+          "next_steps": [
+            "Verify your MoHRE level (1 or 2) with your employer",
+            "Confirm contract salary ≥ AED 30,000/month",
+            "Arrange compliant health insurance",
+            "Apply via ICP/GDRFA Golden visa channels"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1195,8 +1465,15 @@
           },
           "pr_path": "No PR/citizenship; long-term renewable residence while the investment is maintained.",
           "obstacles": "Funds must remain invested; property valuations and fund accreditation are checked; duration conflict for real estate must be clarified with ICP before purchase decisions.",
-          "next_steps": ["Choose the qualifying limb (deposit, company, real estate)", "Verify the current duration for that limb with ICP directly", "Complete the AED 2m investment with documented source of funds", "Apply via ICP/GDRFA"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"],
+          "next_steps": [
+            "Choose the qualifying limb (deposit, company, real estate)",
+            "Verify the current duration for that limb with ICP directly",
+            "Complete the AED 2m investment with documented source of funds",
+            "Apply via ICP/GDRFA"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1224,8 +1501,15 @@
           },
           "pr_path": "No PR/citizenship; renewable long-term residence.",
           "obstacles": "Incubator/authority approval is discretionary; revenue/exit evidence must be audited and UAE-recognised.",
-          "next_steps": ["Map your case to one qualifying limb", "Get incubator/authority approval for a project-based case", "Prepare audited revenue or exit documentation", "Confirm duration with ICP, then apply"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"],
+          "next_steps": [
+            "Map your case to one qualifying limb",
+            "Get incubator/authority approval for a project-based case",
+            "Prepare audited revenue or exit documentation",
+            "Confirm duration with ICP, then apply"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1253,8 +1537,15 @@
           },
           "pr_path": "No PR path; 1-year renewable residence.",
           "obstacles": "Income proof and remote-work evidence are scrutinised; cannot convert remote work into local employment without changing status.",
-          "next_steps": ["Prepare employment contract and salary proof ≥ USD 3,500/month", "Re-verify requirements on u.ae/GDRFA before applying", "Apply for entry visa, then residence and Emirates ID", "Do not accept UAE-local work while on this visa"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-remote-work"],
+          "next_steps": [
+            "Prepare employment contract and salary proof ≥ USD 3,500/month",
+            "Re-verify requirements on u.ae/GDRFA before applying",
+            "Apply for entry visa, then residence and Emirates ID",
+            "Do not accept UAE-local work while on this visa"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-remote-work"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1282,8 +1573,15 @@
           },
           "pr_path": "No PR/citizenship; 5-year renewable retirement residence.",
           "obstacles": "Income must be pension/retirement-type and documentable; Dubai's higher AED 240,000 threshold catches applicants who budget for the federal figure.",
-          "next_steps": ["Document 15 years of work history", "Prove income ≥ AED 180,000/yr (or AED 240,000 for Dubai)", "Choose the emirate before applying — thresholds differ", "Apply via ICP/GDRFA retirement channels"],
-          "sources": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-for-retirees"],
+          "next_steps": [
+            "Document 15 years of work history",
+            "Prove income ≥ AED 180,000/yr (or AED 240,000 for Dubai)",
+            "Choose the emirate before applying — thresholds differ",
+            "Apply via ICP/GDRFA retirement channels"
+          ],
+          "sources": [
+            "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-for-retirees"
+          ],
           "verified": "2026-11-12"
         }
       ]
@@ -1317,8 +1615,17 @@
           },
           "pr_path": "Temporary status only (6-year max with exceptions). Green card normally via employer EB-2/EB-3 (or EB-1) — subject to the India backlog. Citizenship generally 5 years after the green card.",
           "obstacles": "Cap + wage-weighted selection means no offer at a strong wage level = weak odds; the USD 100,000 payment changes employer economics for overseas hires; the real long-term bottleneck is the India EB queue (see EB-2). After job loss there is a grace period of up to 60 days to find a new employer/change status/depart.",
-          "next_steps": ["Secure a genuine specialty-occupation offer", "Compare the offered wage with the DOL prevailing wage (it drives weighted selection)", "Employer files the LCA, then registers in cap season (USD 215)", "If selected, employer files I-129 in the filing window; check whether the USD 100,000 payment applies to your case on the live USCIS page", "Outside the US: visa interview at the US Embassy/Consulate"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations", "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season"],
+          "next_steps": [
+            "Secure a genuine specialty-occupation offer",
+            "Compare the offered wage with the DOL prevailing wage (it drives weighted selection)",
+            "Employer files the LCA, then registers in cap season (USD 215)",
+            "If selected, employer files I-129 in the filing window; check whether the USD 100,000 payment applies to your case on the live USCIS page",
+            "Outside the US: visa interview at the US Embassy/Consulate"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+            "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1346,8 +1653,16 @@
           },
           "pr_path": "Temporary. L-1A managers/executives commonly move to EB-1C (no PERM) — still subject to EB-1 India dates. Citizenship generally 5 years after green card.",
           "obstacles": "Only works inside a qualifying multinational — useless with an unrelated US employer. USCIS scrutinises whether duties are genuinely managerial/executive/specialised; hard 7/5-year maximums.",
-          "next_steps": ["Confirm 1 continuous qualifying year abroad in the last 3 years", "Document the corporate relationship and that both entities are doing business", "US entity files I-129 + L Supplement (or blanket L)", "If permanence is the goal, assess EB-1C early — L-1 time is capped"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager", "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1b-intracompany-transferee-specialized-knowledge"],
+          "next_steps": [
+            "Confirm 1 continuous qualifying year abroad in the last 3 years",
+            "Document the corporate relationship and that both entities are doing business",
+            "US entity files I-129 + L Supplement (or blanket L)",
+            "If permanence is the goal, assess EB-1C early — L-1 time is capped"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager",
+            "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1b-intracompany-transferee-specialized-knowledge"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1375,8 +1690,16 @@
           },
           "pr_path": "Temporary only. Common next step is EB-1A (similar evidence, self-petitionable) or EB-2 NIW. Citizenship generally 5 years after green card.",
           "obstacles": "The evidentiary bar is genuinely high — internal awards and self-promotional coverage do not meet it; building a qualifying record takes years.",
-          "next_steps": ["Audit your record against all 8 criteria; find at least 3 with independent proof", "Close gaps first (judging, scholarly/major-media coverage, documented uptake of your work)", "Line up a US employer/agent petitioner and a defined US role", "File I-129 + O Supplement with the consultation opinion and evidence portfolio", "In parallel, assess EB-1A / EB-2 NIW"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-for-individuals-with-extraordinary-ability"],
+          "next_steps": [
+            "Audit your record against all 8 criteria; find at least 3 with independent proof",
+            "Close gaps first (judging, scholarly/major-media coverage, documented uptake of your work)",
+            "Line up a US employer/agent petitioner and a defined US role",
+            "File I-129 + O Supplement with the consultation opinion and evidence portfolio",
+            "In parallel, assess EB-1A / EB-2 NIW"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-for-individuals-with-extraordinary-ability"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1404,8 +1727,17 @@
           },
           "pr_path": "This IS a green card (after I-140 + I-485/consular step when the priority date is current). Citizenship generally 5 years as a green-card holder.",
           "obstacles": "India EB-1 is backlogged, though least among EB categories — November 2026 Visa Bulletin, India EB-1: Final Action 01FEB23, Dates for Filing 01JUL24. Dates move monthly and can retrogress; USCIS announces monthly which chart may be used.",
-          "next_steps": ["Test EB-1A first — no employer and no PERM needed", "L-1A executives: test EB-1C with the same group", "File the I-140 — the filing date becomes your priority date", "Monitor the monthly Visa Bulletin (India, EB-1) and the USCIS chart announcement", "File I-485 or consular-process when your date is reached"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/permanent-workers", "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"],
+          "next_steps": [
+            "Test EB-1A first — no employer and no PERM needed",
+            "L-1A executives: test EB-1C with the same group",
+            "File the I-140 — the filing date becomes your priority date",
+            "Monitor the monthly Visa Bulletin (India, EB-1) and the USCIS chart announcement",
+            "File I-485 or consular-process when your date is reached"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/permanent-workers",
+            "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1433,8 +1765,17 @@
           },
           "pr_path": "Green card category — but for India, grant is controlled by the Visa Bulletin. Citizenship 5 years AFTER the green card is actually granted, not after filing.",
           "obstacles": "THE most important fact in the US dataset: November 2026 Visa Bulletin, India EB-2 Final Action 01NOV13, Dates for Filing 15JAN15 (rest of world EB-2 Final Action 01APR25). A new 2026 PERM/I-140 filer has a priority date years behind the cutoff — an approved petition does not mean a green card in the near term. Neither USCIS nor State publishes an estimated wait; the checker must NEVER show one.",
-          "next_steps": ["Confirm the job requires an advanced degree/equivalent and that you held the qualification before PERM filing", "Employer runs PERM recruitment and files ETA-9089 — earlier priority date is better", "Employer files I-140 with the approved PERM and ability-to-pay evidence", "Preserve lawful status while waiting (H-1B beyond-6-year extensions may apply)", "Track the Visa Bulletin monthly; file I-485 only when the USCIS chart permits for your priority date"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/permanent-workers", "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"],
+          "next_steps": [
+            "Confirm the job requires an advanced degree/equivalent and that you held the qualification before PERM filing",
+            "Employer runs PERM recruitment and files ETA-9089 — earlier priority date is better",
+            "Employer files I-140 with the approved PERM and ability-to-pay evidence",
+            "Preserve lawful status while waiting (H-1B beyond-6-year extensions may apply)",
+            "Track the Visa Bulletin monthly; file I-485 only when the USCIS chart permits for your priority date"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/permanent-workers",
+            "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1462,8 +1803,17 @@
           },
           "pr_path": "Green card category (EB-2). Priority date = I-140 filing date. Citizenship 5 years after the green card is granted.",
           "obstacles": "Two hurdles: EB-2 standing AND all three Dhanasar prongs with forward-looking evidence — a strong CV alone is not enough. Decisive limit: India EB-2 Final Action 01NOV13 (Nov 2026) — an approved NIW gives you a petition and a priority date, not a green card and not by itself permission to live/work in the US.",
-          "next_steps": ["Confirm EB-2 standing (advanced degree or exceptional ability)", "Define ONE specific endeavour; map evidence to each Dhanasar prong", "Self-file I-140 requesting the NIW — filing date = priority date", "Maintain separate lawful status/residence plans while the date is not current", "File I-485/consular-process only when the Bulletin/USCIS chart permits"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/permanent-workers", "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"],
+          "next_steps": [
+            "Confirm EB-2 standing (advanced degree or exceptional ability)",
+            "Define ONE specific endeavour; map evidence to each Dhanasar prong",
+            "Self-file I-140 requesting the NIW — filing date = priority date",
+            "Maintain separate lawful status/residence plans while the date is not current",
+            "File I-485/consular-process only when the Bulletin/USCIS chart permits"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/permanent-workers",
+            "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1491,8 +1841,17 @@
           },
           "pr_path": "Green card category, subject to India availability. Citizenship 5 years after grant.",
           "obstacles": "November 2026 Visa Bulletin, India EB-3: Final Action 22JAN14, Dates for Filing 15JAN15 — marginally ahead of EB-2 India that month, but the ordering reverses in other months, so EB-3 is not a reliable shortcut. EB-3 'Other Workers' is a separate, even more limited sub-queue — do not conflate.",
-          "next_steps": ["Match the subcategory (skilled/professional/other) to the actual job requirements", "Employer runs PERM and files ETA-9089 (sets the priority date)", "Employer files I-140 with the approved PERM", "Preserve US status while waiting", "File I-485/consular-process when the chart reaches your priority date"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/permanent-workers", "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"],
+          "next_steps": [
+            "Match the subcategory (skilled/professional/other) to the actual job requirements",
+            "Employer runs PERM and files ETA-9089 (sets the priority date)",
+            "Employer files I-140 with the approved PERM",
+            "Preserve US status while waiting",
+            "File I-485/consular-process when the chart reaches your priority date"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/permanent-workers",
+            "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1511,7 +1870,7 @@
             "occupation_list_required": null,
             "notes": "10 full-time US jobs is a hard outcome test enforced at the I-829 stage, not at filing."
           },
-          "fees": "Capital (not a fee): USD 800,000/1,050,000. I-526/I-526E filing fee USD 3,675 (pre-Apr-2024 amount to which USCIS states EB-5 fees reverted — verify in current G-1055). EB-5 Integrity Fund fee and I-829 fee: UNVERIFIED — excluded. Reports of a new EB-5 fee schedule from 30 Nov 2026 are NOT verified — do not publish post-Nov-2026 fees until G-1055 is re-checked. I-485 USD 1,440/1,390 or consular fees (UNVERIFIED).",
+          "fees": "Capital (not a fee): USD 800,000/1,050,000. I-526/I-526E filing fee USD 7,850 (in force since 30 November 2026 under the DHS EB-5 fee rule; USCIS Form G-1055, edition 11/30/26, re-verified 17 December 2026). EB-5 Integrity Fund fee and I-829 fee: not published in this dataset — excluded. I-485 USD 1,440/1,390 or consular fees (not published in this dataset).",
           "family": {
             "spouse": "Spouse and unmarried children under 21 are derivatives — conditional permanent residence with the investor",
             "spouse_work": "Yes, as conditional permanent residents",
@@ -1520,8 +1879,17 @@
           },
           "pr_path": "Direct green-card route but CONDITIONAL for 2 years: file I-829 proving the investment was sustained and 10 jobs created/maintained to remove conditions. Citizenship generally 5 years after residence begins. India EB-5 Unreserved Final Action was reported as 01DEC23 in Nov 2026 Bulletin summaries (re-verify); set-aside currency for India is UNVERIFIED — never publish 'current' claims without opening the current Bulletin.",
           "obstacles": "Capital must be genuinely at risk — loss is possible with no green-card guarantee if the project fails or jobs are not created. Source-of-funds tracing (including India-earned or gifted funds) is document-heavy. Thresholds rise for filings from 1 Jan 2027; regional-center authorisation runs only to 30 Sep 2027.",
-          "next_steps": ["Choose standalone (I-526, direct jobs) vs regional center (I-526E, indirect jobs count)", "Confirm TEA/infrastructure status (USD 800,000) vs standard (USD 1,050,000) using USCIS definitions, not marketing labels", "Complete the lawful source/path-of-funds file BEFORE transferring capital", "File I-526/I-526E — filing date = priority date", "After 2 years of conditional residence, file I-829 to remove conditions"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification", "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"],
+          "next_steps": [
+            "Choose standalone (I-526, direct jobs) vs regional center (I-526E, indirect jobs count)",
+            "Confirm TEA/infrastructure status (USD 800,000) vs standard (USD 1,050,000) using USCIS definitions, not marketing labels",
+            "Complete the lawful source/path-of-funds file BEFORE transferring capital",
+            "File I-526/I-526E — filing date = priority date",
+            "After 2 years of conditional residence, file I-829 to remove conditions"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification",
+            "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1549,8 +1917,12 @@
           },
           "pr_path": "Not applicable.",
           "obstacles": "Citizenship gate — absolute for this audience.",
-          "next_steps": ["Do not pursue unless the applicant acquires Canadian or Mexican citizenship"],
-          "sources": ["https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-nafta-professionals"],
+          "next_steps": [
+            "Do not pursue unless the applicant acquires Canadian or Mexican citizenship"
+          ],
+          "sources": [
+            "https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-nafta-professionals"
+          ],
           "verified": "2026-11-12"
         }
       ]
@@ -1584,8 +1956,16 @@
           },
           "pr_path": "This IS a Resident Visa. Permanent Resident Visa after 2 years as resident meeting conditions. Citizenship possibly after 5 years as resident (indicative; DIA criteria UNVERIFIED).",
           "obstacles": "Most overseas-qualified applicants cannot reach 6 points without first working in NZ (typically on an AEWV) — the realistic sequence is job → AEWV → 1–2 years NZ work → SMC. Wage thresholds rise with the median wage; IQA assessment delays affect non-exempt Indian qualifications.",
-          "next_steps": ["Run the INZ SMC points calculator for your exact qualification/income", "Start the NZQA IQA if your qualification is not on the exempt list", "Target accredited employers with roles at ≥ $35.00/hr", "Sit IELTS/PTE early, aiming for overall 6.5 (2-year validity)", "Submit the free EOI only once you genuinely meet a pathway; lodge within 4 months of invitation"],
-          "sources": ["https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa"],
+          "next_steps": [
+            "Run the INZ SMC points calculator for your exact qualification/income",
+            "Start the NZQA IQA if your qualification is not on the exempt list",
+            "Target accredited employers with roles at ≥ $35.00/hr",
+            "Sit IELTS/PTE early, aiming for overall 6.5 (2-year validity)",
+            "Submit the free EOI only once you genuinely meet a pathway; lodge within 4 months of invitation"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1613,8 +1993,16 @@
           },
           "pr_path": "Resident Visa on grant — NO prior NZ work period required. PRV after 2 years as resident.",
           "obstacles": "The occupation must match the Tier 1 listing exactly, including qualification, registration and pay conditions — a similar job title is not enough. NZ professional registration (nursing/medical councils, Engineering NZ) can be the long pole.",
-          "next_steps": ["Search your exact occupation on the INZ Green List tool; note tier and all requirements", "Start NZ registration or IQA if the occupation requires it", "Apply only to accredited employers paying at/above the specified rate", "Meet IELTS 6.5", "Apply for residence directly once you hold the offer"],
-          "sources": ["https://www.immigration.govt.nz/visas/straight-to-residence-visa/"],
+          "next_steps": [
+            "Search your exact occupation on the INZ Green List tool; note tier and all requirements",
+            "Start NZ registration or IQA if the occupation requires it",
+            "Apply only to accredited employers paying at/above the specified rate",
+            "Meet IELTS 6.5",
+            "Apply for residence directly once you hold the offer"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/straight-to-residence-visa/"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1642,8 +2030,16 @@
           },
           "pr_path": "Resident Visa after the 24 months. PRV after a further 2 years as resident.",
           "obstacles": "No residence on day one — minimum ~2 years working in NZ first, and the 24 months must fall inside a 30-month window, so gaps or employer changes can break eligibility. Pay must stay at/above the required rate for the whole counting period.",
-          "next_steps": ["Confirm your occupation is Tier 2 (not Tier 1, not removed from Mar 2027) and record its specified wage", "Enter on an AEWV with an accredited employer in the exact occupation", "Keep payslips and contracts proving 24 months at/above the rate within 30 months", "Meet IELTS 6.5 in time for the residence application", "Apply as soon as the 24 qualifying months complete — and before turning 56"],
-          "sources": ["https://www.immigration.govt.nz/visas/work-to-residence-visa/"],
+          "next_steps": [
+            "Confirm your occupation is Tier 2 (not Tier 1, not removed from Mar 2027) and record its specified wage",
+            "Enter on an AEWV with an accredited employer in the exact occupation",
+            "Keep payslips and contracts proving 24 months at/above the rate within 30 months",
+            "Meet IELTS 6.5 in time for the residence application",
+            "Apply as soon as the 24 qualifying months complete — and before turning 56"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/work-to-residence-visa/"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1671,8 +2067,16 @@
           },
           "pr_path": "NO direct PR path — temporary only. It is a feeder: AEWV time in the right occupation at the right wage counts toward SMC points/pathways and the Green List Tier 2 24-month requirement.",
           "obstacles": "Entirely employer-dependent. INZ warns job-offer scams targeting India/South Asia are common — genuine employers/recruiters cannot charge for a job. Skill level 4–5 roles get shorter stays and largely no family support.",
-          "next_steps": ["Verify the employer on INZ's accredited employer list before accepting any offer", "Confirm the ANZSCO skill level and market rate — and the $35.00/hr residence threshold if residence is the goal", "Evidence one skills-threshold route (2 years' experience or Level 4+/IQA)", "Sit the English test only if your job is skill level 3–5", "Apply online after the employer's job-check token is issued; never pay a recruiter for the job itself"],
-          "sources": ["https://www.immigration.govt.nz/aewv"],
+          "next_steps": [
+            "Verify the employer on INZ's accredited employer list before accepting any offer",
+            "Confirm the ANZSCO skill level and market rate — and the $35.00/hr residence threshold if residence is the goal",
+            "Evidence one skills-threshold route (2 years' experience or Level 4+/IQA)",
+            "Sit the English test only if your job is skill level 3–5",
+            "Apply online after the employer's job-check token is issued; never pay a recruiter for the job itself"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/aewv"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1700,8 +2104,16 @@
           },
           "pr_path": "NO PR PATH — INZ states Temporary Employment Entry visas do not provide a pathway to residence, and this visa's work does not count toward skilled-residence experience requirements. Residence requires switching to a qualifying route (e.g. AEWV → SMC/Green List) on its own terms.",
           "obstacles": "Hard sector caps, first-come; closed occupation list; the 3-years-in/3-years-out rule. The biggest trap: users may assume this 'skilled' visa builds residence time — it does not.",
-          "next_steps": ["Check your occupation and its sector cap on the INZ India Skilled Work Visa page", "Read the per-occupation qualification/experience/registration requirements", "Secure an offer (≥30 hrs/wk) from an AEWV-accredited employer", "Sit the required English test", "If residence is the real goal, compare the AEWV first — AEWV time can count toward residence, this visa's cannot"],
-          "sources": ["https://www.immigration.govt.nz/visas/india-skilled-work-visa/"],
+          "next_steps": [
+            "Check your occupation and its sector cap on the INZ India Skilled Work Visa page",
+            "Read the per-occupation qualification/experience/registration requirements",
+            "Secure an offer (≥30 hrs/wk) from an AEWV-accredited employer",
+            "Sit the required English test",
+            "If residence is the real goal, compare the AEWV first — AEWV time can count toward residence, this visa's cannot"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/india-skilled-work-visa/"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1729,8 +2141,16 @@
           },
           "pr_path": "Resident Visa from grant (travel conditions 4 years Growth / 6 years Balanced from first entry). Permanent Resident Visa after the investment period (36/60 months) once conditions are met and removed (removal: no cost).",
           "obstacles": "Capital is genuinely at risk and locked for 3–5 years, with compliance checks at 24 months and period-end; failure to meet conditions can mean leaving NZ. Only Invest NZ-approved funds/direct investments qualify.",
-          "next_steps": ["Choose Growth ($5m/3 yrs) vs Balanced ($10m/5 yrs) by risk and time-in-NZ preference", "Document the lawful source of funds and the banking transfer path", "Use only Invest NZ-acceptable investments", "Apply stating the category and nominated funds", "Diarise the 24-month and end-of-period evidence requirements"],
-          "sources": ["https://www.immigration.govt.nz/visas/active-investor-plus-visa/"],
+          "next_steps": [
+            "Choose Growth ($5m/3 yrs) vs Balanced ($10m/5 yrs) by risk and time-in-NZ preference",
+            "Document the lawful source of funds and the banking transfer path",
+            "Use only Invest NZ-acceptable investments",
+            "Apply stating the category and nominated funds",
+            "Diarise the 24-month and end-of-period evidence requirements"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/active-investor-plus-visa/"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1758,8 +2178,17 @@
           },
           "pr_path": "Resident Visa after 3 years ($1m) or 12 months ($2m) of compliant operation; PRV after 2 years as resident meeting conditions.",
           "obstacles": "You must actually buy and run a real 5+-year-old, 5+-staff business; the purchase must complete inside the Establishment stage or the visa lapses. Job-creation and 184-days/year presence conditions are audited before residence.",
-          "next_steps": ["Confirm 3 years' acceptable business experience with documents", "Identify a qualifying business; commission independent valuation and financial/legal due diligence", "Prove the $1m/$2m funds (lawfully earned; limited borrowing) plus the $500k reserve", "Meet IELTS 5.0 if needed; lodge with the Business Proposal form", "Complete the purchase within 9 months of grant and run the business to the job/presence conditions from day one"],
-          "sources": ["https://www.immigration.govt.nz/visas/business-investor-work-visa/", "https://www.immigration.govt.nz/visas/business-investor-resident-visa/"],
+          "next_steps": [
+            "Confirm 3 years' acceptable business experience with documents",
+            "Identify a qualifying business; commission independent valuation and financial/legal due diligence",
+            "Prove the $1m/$2m funds (lawfully earned; limited borrowing) plus the $500k reserve",
+            "Meet IELTS 5.0 if needed; lodge with the Business Proposal form",
+            "Complete the purchase within 9 months of grant and run the business to the job/presence conditions from day one"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/business-investor-work-visa/",
+            "https://www.immigration.govt.nz/visas/business-investor-resident-visa/"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1787,8 +2216,16 @@
           },
           "pr_path": "Resident Visa (indefinite stay) — BUT a Permanent Resident Visa only after holding the Parent Resident Visa for 10 years in a row, not the usual 2. Treat PRV timing as 10 years for this visa.",
           "obstacles": "Cannot start until the child has been a resident/citizen for 3 years AND meets a high sponsor-income test sustained over 2 of 3 tax years. The 2,500/year cap with a queue means meeting the criteria does not mean quick selection. The sponsor is financially liable for 10 years, and the health standard can be decisive for older parents.",
-          "next_steps": ["Child secures residence first; track the 3-year and 184-days/year clocks", "Child builds IRD-evidenced income of at least $109,200 (single sponsor, 1 parent) for 2 of 3 years", "Lodge the parent's EOI ($450); keep details current and re-confirm interest every 2 years", "On invitation, complete medicals and police certificates and lodge within 4 months", "In parallel, assess the Parent Boost Visitor Visa for visits in the meantime"],
-          "sources": ["https://www.immigration.govt.nz/visas/parent-resident-visa/"],
+          "next_steps": [
+            "Child secures residence first; track the 3-year and 184-days/year clocks",
+            "Child builds IRD-evidenced income of at least $109,200 (single sponsor, 1 parent) for 2 of 3 years",
+            "Lodge the parent's EOI ($450); keep details current and re-confirm interest every 2 years",
+            "On invitation, complete medicals and police certificates and lodge within 4 months",
+            "In parallel, assess the Parent Boost Visitor Visa for visits in the meantime"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/parent-resident-visa/"
+          ],
           "verified": "2026-11-12"
         },
         {
@@ -1816,11 +2253,20 @@
           },
           "pr_path": "NONE — INZ expressly: this visa 'is not a pathway to residence'. Time on it does not advance the Parent Resident Visa (and breaking insurance conditions can harm that eligibility). Residence for parents = Parent Resident Visa only.",
           "obstacles": "Insurance cost and availability for older parents, maintained continuously for 5–10 years, is the real price of this visa. Must apply offshore; the year-3 compliance check requires leaving NZ.",
-          "next_steps": ["Confirm the child sponsor meets the 184-days test and (if used) the $72,800 income test", "Quote compliant insurance (≥$250k emergency / ≥$100k cancer) BEFORE applying", "Choose the money route: sponsor income vs parent income vs parent funds", "Apply from outside NZ; buy 12 months of insurance within 3 months of approval in principle", "Diarise the year-3 offshore compliance check"],
-          "sources": ["https://www.immigration.govt.nz/visas/parent-boost-visitor-visa/"],
+          "next_steps": [
+            "Confirm the child sponsor meets the 184-days test and (if used) the $72,800 income test",
+            "Quote compliant insurance (≥$250k emergency / ≥$100k cancer) BEFORE applying",
+            "Choose the money route: sponsor income vs parent income vs parent funds",
+            "Apply from outside NZ; buy 12 months of insurance within 3 months of approval in principle",
+            "Diarise the year-3 offshore compliance check"
+          ],
+          "sources": [
+            "https://www.immigration.govt.nz/visas/parent-boost-visitor-visa/"
+          ],
           "verified": "2026-11-12"
         }
       ]
     }
-  ]
+  ],
+  "reverified_2026_12_17": "December 2026 re-verification run (17 December 2026): all UK routes, all priced Australian routes, NZ routes checked, Canada FSWP + economic-class fees, Singapore EP/S Pass, Germany Blue Card thresholds, USA H-1B and I-140 figures, UAE standard work-permit range re-checked against official sources. Corrections applied: EB-5 filing fee, Canada economic-class fees, IYPS and Innovator Founder fee fields. See the public Data & corrections log."
 }
