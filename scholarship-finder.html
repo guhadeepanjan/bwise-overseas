@@ -28,7 +28,12 @@
 <select id="sf-country"><option value="">All six countries</option><option>Singapore</option><option>Canada</option><option>United States</option><option>United Kingdom</option><option>Australia</option><option>United Arab Emirates</option></select></label>
 <label>Search the published scholarship information
 <input type="search" id="sf-q" placeholder="e.g. merit, leadership, Pearson, full tuition"></label>
+<label>Application deadline
+<select id="sf-deadline"><option value="">All records</option><option value="open">Open now (published deadline still ahead)</option><option value="has">Has a published deadline</option></select></label>
+<label>Eligibility (as published)
+<select id="sf-eligibility"><option value="">All records</option></select></label>
 </div>
+<p class="sf-count" style="margin-top:0">Deadline and eligibility filters use structured fields that are added to a record <b>only where the university itself publishes them</b>. Structured deadline and eligibility fields were added on 17 December 2026 for the 26 named scholarships whose universities publish them; the remaining records carry no structured fields, so they appear only in unfiltered views. Nothing is ever guessed to fill them.</p>
 <p class="sf-count" id="sf-count" role="status" aria-live="polite"></p>
 <div id="sf-results"></div>
 <p style="max-width:820px;color:var(--muted);line-height:1.7;font-size:14.5px">This finder covers the universities for which published scholarship information is held in the Fact Check dataset — 59 of the 60 universities. Where a university's scholarship details are not in the dataset, nothing is shown for it here; we never fill a gap with an invented award, amount or deadline. Scholarship terms change — sometimes mid-cycle — so confirm the details for your exact intake on the university's own page (linked on every card) before relying on them.</p>
@@ -40,12 +45,28 @@
   var data = window.BW_SCHOLARSHIPS || [];
   var countryEl = document.getElementById('sf-country');
   var qEl = document.getElementById('sf-q');
+  var deadlineEl = document.getElementById('sf-deadline');
+  var eligEl = document.getElementById('sf-eligibility');
+  // Structured fields (deadline: 'YYYY-MM-DD', eligibility: string) drop in
+  // per record when — and only when — the university publishes them.
+  (function () {
+    var seen = {};
+    data.forEach(function (u) { if (u.eligibility) seen[u.eligibility] = 1; });
+    Object.keys(seen).sort().forEach(function (v) {
+      var o = document.createElement('option'); o.value = v; o.textContent = v; eligEl.appendChild(o);
+    });
+  })();
   var out = document.getElementById('sf-results');
   var count = document.getElementById('sf-count');
   function strip(html) { var d = document.createElement('div'); d.innerHTML = html; return d.textContent || ''; }
   function render() {
     var c = countryEl.value, q = (qEl.value || '').trim().toLowerCase();
+    var dl = deadlineEl.value, el2 = eligEl.value;
+    var today = new Date().toISOString().slice(0, 10);
     var rows = data.filter(function (u) {
+      if (dl === 'has' && !u.deadline) return false;
+      if (dl === 'open' && !(u.deadline && u.deadline >= today)) return false;
+      if (el2 && u.eligibility !== el2) return false;
       if (c && u.country !== c) return false;
       if (q && (u.name + ' ' + strip(u.html)).toLowerCase().indexOf(q) === -1) return false;
       return true;
@@ -53,6 +74,8 @@
     count.textContent = rows.length + (rows.length === 1 ? ' university' : ' universities') + ' with published scholarship information' + (c ? ' in ' + c : '') + (q ? ' matching "' + qEl.value.trim() + '"' : '') + '.';
     out.innerHTML = rows.map(function (u) {
       return '<article class="sf-card"><span class="sf-country">' + u.country + '</span><h3>' + u.name + '</h3>' +
+        (u.deadline ? '<p class="sf-body"><b>Published deadline:</b> ' + u.deadline + '</p>' : '') +
+        (u.eligibility ? '<p class="sf-body"><b>Eligibility (as published):</b> ' + u.eligibility + '</p>' : '') +
         '<div class="sf-body">' + u.html + '</div>' +
         '<p class="sf-links">' + (u.link ? '<a href="' + u.link + '" target="_blank" rel="noopener">Official university page</a> · ' : '') +
         '<a href="admissions-fact-check.html">Check this university in Uni Fact Check</a></p></article>';
@@ -60,6 +83,8 @@
   }
   countryEl.addEventListener('change', render);
   qEl.addEventListener('input', render);
+  deadlineEl.addEventListener('change', render);
+  eligEl.addEventListener('change', render);
   render();
 })();
 </script>

@@ -15,6 +15,12 @@ BWise Overseas is an independent global mobility intelligence platform run by Sh
 - **Scholarship Finder** — The published scholarship information held in the Uni Fact Check dataset: 59 universities across the same 6 countries, searchable by country or keyword. Only what universities publish; nothing invented. Free. https://bwiseoverseas.com/scholarship-finder.html
 - **CareerCompass** — One CV, one country, a career plan built only from firms verified on their own official websites: 148 firms across India, Singapore, the UAE, the UK and Canada. The CV is processed in the visitor's browser and never uploaded. Short report free. https://bwiseoverseas.com/career-compass/
 
+## Guides
+
+- **UK Graduate visa** — Target query "UK Graduate visa rules": who can apply, 2 years if you apply on or before 31 December 2026 and 18 months from 1 January 2027, the £937 fee and the £1,035-a-year health surcharge, from GOV.UK, checked 17 December 2026. https://bwiseoverseas.com/guides/uk-graduate-visa.html
+- **Germany blocked account (Sperrkonto)** — Target query "Germany blocked account amount": €11,904 for the first year (€992 a month), who needs it, how the monthly payout works and the alternatives the rules allow, from official German sources, checked 17 December 2026. https://bwiseoverseas.com/guides/germany-blocked-account.html
+- Guides index: https://bwiseoverseas.com/guides/
+
 ## Key pages
 
 - Home: https://bwiseoverseas.com/
@@ -33,3 +39,14 @@ BWise Overseas is an independent global mobility intelligence platform run by Sh
 - Banking & financial services firms guide: https://bwiseoverseas.com/professions/banking-and-financial-services.html
 - Sample Relocation Assessment: https://bwiseoverseas.com/pathway-check/sample.html
 - Contact: https://bwiseoverseas.com/contact.html
+- [Application deadlines](https://bwiseoverseas.com/application-deadlines.html): Published application rounds for 52 universities, checked 17 December 2026
+- [Technical University of Munich](https://bwiseoverseas.com/universities/technical-university-of-munich.html)
+- [Ludwig Maximilian University of Munich](https://bwiseoverseas.com/universities/ludwig-maximilian-university-of-munich.html)
+- [Heidelberg University](https://bwiseoverseas.com/universities/heidelberg-university.html)
+- [RWTH Aachen University](https://bwiseoverseas.com/universities/rwth-aachen-university.html)
+- [Technical University of Berlin](https://bwiseoverseas.com/universities/technical-university-of-berlin.html)
+- [University of Freiburg](https://bwiseoverseas.com/universities/university-of-freiburg.html)
+- [University of Bonn](https://bwiseoverseas.com/universities/university-of-bonn.html)
+- [Karlsruhe Institute of Technology](https://bwiseoverseas.com/universities/karlsruhe-institute-of-technology.html)
+- [University of Hamburg](https://bwiseoverseas.com/universities/university-of-hamburg.html)
+- [Free University of Berlin](https://bwiseoverseas.com/universities/free-university-of-berlin.html)
