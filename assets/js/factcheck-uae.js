@@ -13,7 +13,7 @@
    differential); fees are labelled accordingly.
    ============================================================ */
 window.FC_DATA = window.FC_DATA || {};
-window.FC_DATA.uae = { rate: 25.82, cur: "AED", curSymbol: "AED ", unis: [
+window.FC_DATA.uae = { rate: 25.07, cur: "AED", curSymbol: "AED ", unis: [
 
 /* ================= 1. New York University Abu Dhabi (NYUAD) ================= */
 {

@@ -46,6 +46,61 @@
   }
 })();
 
+/* ============================================================
+   BWISE_CONFIG — central site configuration (item 24, 17 Dec 2026)
+   ------------------------------------------------------------
+   whatsappNumber: BWise WhatsApp Business number, international
+   format, digits only (e.g. "6591234567"). It is EMPTY on purpose:
+   no number has been issued yet, and a number must never be
+   invented. When Deepanjan supplies the real business number, set
+   it here and every [data-whatsapp-cta] element on the site
+   activates automatically — no other edit is needed.
+   newsletterEndpoint: the bwise-newsletter Worker subscribe URL.
+   ============================================================ */
+var BWISE_CONFIG = {
+  whatsappNumber: "",
+  newsletterEndpoint: "https://bwise-newsletter.guhadeepanjan.workers.dev/subscribe"
+};
+
+/* WhatsApp CTAs: unhidden and given a wa.me href ONLY when a real
+   number is configured above. With an empty number they stay hidden
+   and inert — the site never links to a guessed number. */
+(function(){
+  var num=(window.BWISE_CONFIG&&BWISE_CONFIG.whatsappNumber||"").replace(/\D/g,"");
+  if(!num)return;
+  document.querySelectorAll("[data-whatsapp-cta]").forEach(function(a){
+    var text=a.getAttribute("data-whatsapp-text")||"Hello BWise Overseas, I have a question.";
+    a.setAttribute("href","https://wa.me/"+num+"?text="+encodeURIComponent(text));
+    a.setAttribute("target","_blank");a.setAttribute("rel","noopener");
+    a.hidden=false;a.removeAttribute("hidden");
+  });
+})();
+
+/* Monthly newsletter opt-in (item 23): posts to the bwise-newsletter
+   Worker, which stores the address in D1 and sends a double opt-in
+   confirmation email. Failure is reported honestly on the form —
+   success is never simulated. */
+(function(){
+  document.querySelectorAll("[data-newsletter-form]").forEach(function(form){
+    form.addEventListener("submit",function(ev){
+      ev.preventDefault();
+      var box=form.closest("[data-newsletter]");
+      var msg=box?box.querySelector("[data-newsletter-msg]"):null;
+      var input=form.querySelector('input[type="email"]');
+      var email=input?input.value.trim():"";
+      if(!email){if(msg)msg.textContent="Please enter your email address.";return;}
+      if(msg)msg.textContent="Sending…";
+      fetch(BWISE_CONFIG.newsletterEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,source:form.getAttribute("data-source")||location.pathname})})
+        .then(function(r){return r.json().catch(function(){return{};}).then(function(d){return{ok:r.ok,d:d};});})
+        .then(function(out){
+          if(out.ok&&out.d&&out.d.ok){if(msg)msg.textContent="Thank you — please check your inbox and click the confirmation link to finish subscribing.";form.reset();}
+          else if(msg)msg.textContent="We could not take your subscription just now. Please try again later, or write to inquiry@bwiseoverseas.com.";
+        })
+        .catch(function(){if(msg)msg.textContent="We could not take your subscription just now. Please try again later, or write to inquiry@bwiseoverseas.com.";});
+    });
+  });
+})();
+
 /* BWise first-party analytics beacon loader (cookieless — see
    assets/js/analytics.js). Derives the beacon URL from this file's
    own URL, so it resolves correctly at any folder depth. */

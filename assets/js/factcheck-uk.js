@@ -10,7 +10,7 @@
    holistic) carry caveats the integrator may render.
    ============================================================ */
 window.FC_DATA = window.FC_DATA || {};
-window.FC_DATA.uk = { rate: 127.08, cur: "GBP", curSymbol: "£", unis: [
+window.FC_DATA.uk = { rate: 118.21, cur: "GBP", curSymbol: "£", unis: [
 
 /* ================= 1. University of Oxford ================= */
 {
@@ -21,10 +21,10 @@ window.FC_DATA.uk = { rate: 127.08, cur: "GBP", curSymbol: "£", unis: [
   livingNote: "Oxford’s own estimate: £1,425–£2,035 per month (2025–26), budgeted over 9 months = £12,825–£18,315 a year. Figure used is the midpoint of that published range.",
   english: "Oxford applies its HIGHER level to ALL undergraduate courses: IELTS Academic 7.5 overall with at least 7.0 in each component; TOEFL iBT 110 (Listening 22, Reading 24, Speaking 25, Writing 24); PTE Academic 76 with at least 66 in each component; Cambridge C1 Advanced / C2 Proficiency 191 with at least 185 in each component. Evidence must be shown by 31 July in the year of the offer. Oxford does NOT publish a CBSE/ISC English exemption — an Indian applicant whose first language is not English should plan to sit one of these tests.",
   scholarships: "Reach Oxford Scholarship — open to Indian nationals (India is explicitly on the eligible-country list): course fees, a grant for living costs and one return air fare per year for 3–4 years; for candidates of the highest academic ability with financial need and social commitment — NO numeric minimum is published; all subjects EXCEPT Medicine; you must hold an Oxford offer first, then apply (2027-entry deadline 26 January 2027); only about 2–3 awards a year. Simon and June Li Undergraduate Scholarship — for students ordinarily resident in India, Social Sciences Division courses only (covers Economics and Management and PPE; not Medicine or Computer Science): course fees plus a living-cost grant, on academic merit and financial need, no numeric minimum published; one award for 2027 entry. GREAT Scholarships are not open to undergraduates; Felix and Weidenfeld-Hoffmann are postgraduate only.",
-  feesNote: "Fees shown are 2025–26 Overseas annual fees. Oxford charges ONE combined course fee that already includes the college fee. The overall Overseas range for 2026–27 is £37,380–£62,820. Oxford publishes its Indian requirement by A-level grade band, not course by course (2026 entry table).",
+  feesNote: "Fees shown are Overseas annual fees as published for 2026 entry (Economics and Management £43,600, re-verified 17 December 2026; £46,210 published for 2027 entry). Oxford charges ONE combined course fee that already includes the college fee. The overall Overseas range for 2026–27 is £37,380–£62,820. Oxford publishes its Indian requirement by A-level grade band, not course by course (2026 entry table).",
   holistic: "One UCAS personal statement and an academic reference are used in selection, alongside predicted/achieved grades and any required test. Shortlisted candidates are interviewed in December. For the five courses below, no written work is required (2026 entry). There is no published extracurricular requirement.",
   streams: [
-    { n: "Economics and Management (BA)", fee: 38550, req: {
+    { n: "Economics and Management (BA)", fee: 43600, req: {
       cbse: "A*AA band (2026 entry): CBSE A1 A1 A1 A2 A2, with A1 in Mathematics. Admissions test: TSA Section 1 for 2026 entry; TARA for 2027 entry.",
       icse: "A*AA band (2026 entry): at least 90% overall, at least 95% in three subjects including Mathematics, at least 85% in the other two. Admissions test: TSA Section 1 for 2026 entry; TARA for 2027 entry.",
       ib: "39 points including 766 at Higher Level; Mathematics must have been studied to A-Level (A*/A) or HL (score 6 or 7). Admissions test: TSA Section 1 for 2026 entry; TARA for 2027 entry.",

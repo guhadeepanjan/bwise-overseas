@@ -10,7 +10,7 @@
    own published beyond-tuition cost-of-attendance total.
    ============================================================ */
 window.FC_DATA = window.FC_DATA || {};
-window.FC_DATA.usa = { rate: 94.811, cur: "USD", curSymbol: "$", unis: [
+window.FC_DATA.usa = { rate: 92.08, cur: "USD", curSymbol: "$", unis: [
 /* ================= 1. Harvard ================= */
 {
   name: "Harvard University",
