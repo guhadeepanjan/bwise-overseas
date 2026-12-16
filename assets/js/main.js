@@ -45,3 +45,8 @@
     window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
   }
 })();
+
+/* BWise first-party analytics beacon loader (cookieless — see
+   assets/js/analytics.js). Derives the beacon URL from this file's
+   own URL, so it resolves correctly at any folder depth. */
+(function(){try{var s=document.currentScript;if(!s||!s.src)return;var u=s.src.replace(/main\.js(\?.*)?$/,"analytics.js");if(u===s.src)return;var t=document.createElement("script");t.async=true;t.src=u;document.head.appendChild(t);}catch(e){}})();
