@@ -10,9 +10,9 @@ BWise Overseas is an independent global mobility intelligence platform run by Sh
 
 ## The three tools
 
-- **Uni Fact Check** — Check a university admission claim against the university's own published rules: entry requirements, English-language tests, scholarships and costs. 60 universities in 6 countries (Singapore, Canada, USA, UK, Australia, UAE). Free. https://bwiseoverseas.com/admissions-fact-check.html
+- **Uni Fact Check** — Check a university admission claim against the university's own published rules: entry requirements, English-language tests, scholarships and costs. 120 universities in 12 countries (Singapore, Canada, USA, UK, Australia, UAE, Germany, New Zealand, Hong Kong, Japan, China, South Korea). Free. https://bwiseoverseas.com/admissions-fact-check.html
 - **Relocation Assessment** — Which countries are worth considering for your profile, then route-by-route eligibility verdicts across 61 immigration routes in 8 countries, checked against official government sources. Guidance only, not immigration advice. First two countries free after email verification. https://bwiseoverseas.com/pathway-check/
-- **Scholarship Finder** — The published scholarship information held in the Uni Fact Check dataset: 59 universities across the same 6 countries, searchable by country or keyword. Only what universities publish; nothing invented. Free. https://bwiseoverseas.com/scholarship-finder.html
+- **Scholarship Finder** — The published scholarship information held in the Uni Fact Check dataset: 59 universities across 6 countries (Singapore, Canada, USA, UK, Australia, UAE), searchable by country or keyword. Only what universities publish; nothing invented. Free. https://bwiseoverseas.com/scholarship-finder.html
 - **CareerCompass** — One CV, one country, a career plan built only from firms verified on their own official websites: 148 firms across India, Singapore, the UAE, the UK and Canada. The CV is processed in the visitor's browser and never uploaded. Short report free. https://bwiseoverseas.com/career-compass/
 
 ## Guides
@@ -34,7 +34,7 @@ BWise Overseas is an independent global mobility intelligence platform run by Sh
 - Work abroad (for professionals): https://bwiseoverseas.com/work-abroad.html
 - Move abroad (for relocating families): https://bwiseoverseas.com/move-abroad.html
 - Check Before You Choose (campaign): https://bwiseoverseas.com/check-before-you-choose.html
-- Universities directory (all 60, by country): https://bwiseoverseas.com/universities/
+- Universities directory (70 with full profile pages, by country; Uni Fact Check covers 120 universities in 12 countries): https://bwiseoverseas.com/universities/
 - Country hubs: https://bwiseoverseas.com/countries/ — Canada, Australia, United States, United Kingdom, Singapore, UAE, Germany, New Zealand
 - Banking & financial services firms guide: https://bwiseoverseas.com/professions/banking-and-financial-services.html
 - Sample Relocation Assessment: https://bwiseoverseas.com/pathway-check/sample.html
