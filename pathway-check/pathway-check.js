@@ -656,7 +656,7 @@
       return '<section class="pc-country-block"><h3>' + esc(cn) + "</h3>" + avail.concat(unavail).map(function (x) { return cardHtml(x); }).join("") + "</section>";
     }).join("");
     el("pc-detail-cards").innerHTML = html;
-    el("pc-print-sub").textContent = "Detailed review: " + countries.join(" and ") + ". Prepared against official rules verified on 12 November 2026. General guidance, not immigration advice.";
+    el("pc-print-sub").textContent = "Detailed review: " + countries.join(" and ") + ". Prepared against official rules verified on 25 December 2026. General guidance, not immigration advice.";
     setStage(4);
     el("pc-detail").style.display = "block";
     el("pc-consult").style.display = "block";

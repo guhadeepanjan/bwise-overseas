@@ -1,9 +1,9 @@
 {
   "dataset": "BWise Overseas Pathway Check — immigration pathways dataset",
   "version": "v1",
-  "verified_date": "2026-11-12",
+  "verified_date": "2026-12-25",
   "audience": "Indian skilled professionals first",
-  "disclaimer": "Guidance only, not immigration advice. Official sources only. Figures marked UNVERIFIED were not confirmed on an official page during the 2026-11-12 research pass and are excluded from checker fields.",
+  "disclaimer": "Guidance only, not immigration advice. Official sources only. Figures marked UNVERIFIED were not confirmed on an official page during the research passes to 25 December 2026 and are excluded from checker fields.",
   "countries": [
     {
       "country": "Canada",
@@ -44,7 +44,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Canadian Experience Class (CEC) — Express Entry",
@@ -80,7 +80,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Federal Skilled Trades Program (FSTP) — Express Entry",
@@ -116,7 +116,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Provincial Nominee Program (PNP)",
@@ -152,7 +152,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Atlantic Immigration Program (AIP)",
@@ -188,7 +188,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Rural Community Immigration Pilot (RCIP)",
@@ -224,7 +224,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-community-immigration-pilot.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Start-up Visa Program",
@@ -259,7 +259,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Self-Employed Persons Program",
@@ -293,7 +293,7 @@
           "sources": [
             "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/self-employed.html"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         }
       ]
     },
@@ -336,7 +336,7 @@
           "sources": [
             "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Skilled Nominated visa (subclass 190)",
@@ -373,7 +373,7 @@
           "sources": [
             "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Skilled Work Regional (Provisional) visa (subclass 491)",
@@ -409,7 +409,7 @@
           "sources": [
             "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Skills in Demand visa (subclass 482)",
@@ -445,7 +445,7 @@
           "sources": [
             "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Employer Nomination Scheme (subclass 186)",
@@ -481,7 +481,7 @@
           "sources": [
             "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Skilled Employer Sponsored Regional visa (subclass 494)",
@@ -517,7 +517,7 @@
           "sources": [
             "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-provisional-494"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "National Innovation visa (subclass 858)",
@@ -553,7 +553,7 @@
           "sources": [
             "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Business Innovation and Investment visa (subclass 188)",
@@ -600,13 +600,13 @@
           "name": "EU Blue Card",
           "category": "employer-sponsored",
           "who_for": "Degree-holding professionals with a concrete German job offer at or above the salary threshold.",
-          "requirements": "Recognised/comparable degree (check anabin or get a ZAB assessment). Binding job offer (at least 6 months). Salary 2026: €50,700 gross/year standard; €45,934.20 for shortage occupations, recent graduates (degree within last 3 years) and IT specialists. IT specialists without a degree qualify with at least 3 years' relevant experience in the last 7 years. No German required for the card itself.",
+          "requirements": "Recognised/comparable degree (check anabin or get a ZAB assessment). Binding job offer (at least 6 months). Salary 2026: €50,700 gross/year standard; €45,934.20 for shortage occupations, recent graduates (degree within last 3 years) and IT specialists. From 1 Jan 2027 the thresholds rise to €53,100 standard and €48,108.60 for the reduced categories (Federal Ministry of the Interior notice, Bundesanzeiger, 22 Dec 2026). IT specialists without a degree qualify with at least 3 years' relevant experience in the last 7 years. No German required for the card itself.",
           "checker": {
             "age_max": null,
             "needs_job_offer": true,
             "points_system": null,
             "min_language": "None for the card; German A1 shortens settlement to 27 months, B1 to 21 months",
-            "funds_or_salary_threshold": "€50,700/yr (2026); €45,934.20 shortage/new-entrant/IT",
+            "funds_or_salary_threshold": "€50,700/yr (2026), €53,100 from 1 Jan 2027; €45,934.20 shortage/new-entrant/IT (2026), €48,108.60 from 1 Jan 2027",
             "min_education": "Recognised degree (anabin/ZAB) — waived for IT specialists with 3 yrs experience in last 7",
             "min_experience_years": null,
             "occupation_list_required": "Lower threshold applies to the official shortage-occupation list",
@@ -630,7 +630,7 @@
           "sources": [
             "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Work visa for qualified professionals (§§18a/18b)",
@@ -708,13 +708,13 @@
           "name": "Opportunity Card (Chancenkarte)",
           "category": "points",
           "who_for": "Job-seekers who want to come to Germany for up to a year to find qualified work — no job offer needed.",
-          "requirements": "Two doors. Door 1 (full recognition): qualification fully recognised in Germany — no points and no language proof needed. Door 2 (points): at least 6 points across qualification, experience, language, age, prior Germany stay and partner criteria; language German A1 or English B2; vocational training (≥2 years) or degree state-recognised at home. Proof of funds €1,091/month (blocked account or equivalent) — the detailed points table and funds figure need re-verification before hard-coding, so treat funds as indicative here. Part-time work up to 20 hrs/week allowed while job-hunting.",
+          "requirements": "Two doors. Door 1 (full recognition): qualification fully recognised in Germany — no points and no language proof needed. Door 2 (points): at least 6 points across qualification, experience, language, age, prior Germany stay and partner criteria; language German A1 or English B2; vocational training (≥2 years) or degree state-recognised at home. Proof of funds €1,091/month (blocked account or equivalent) — the official figure for 2026; no 2027 figure had been published as of 25 Dec 2026. Part-time work up to 20 hrs/week allowed while job-hunting.",
           "checker": {
             "age_max": null,
             "needs_job_offer": false,
             "points_system": "Points door: minimum 6 points (qualification, experience, language, age, Germany ties, partner). Full-recognition door: no points needed",
             "min_language": "German A1 or English B2 (points door only)",
-            "funds_or_salary_threshold": "Blocked-account proof ~€1,091/month — detailed figure UNVERIFIED for hard-coding",
+            "funds_or_salary_threshold": "Blocked-account proof €1,091/month (official 2026 figure; 2027 figure not yet published as of 25 Dec 2026)",
             "min_education": "Degree or ≥2-year vocational qualification, state-recognised at home",
             "min_experience_years": null,
             "occupation_list_required": null,
@@ -738,7 +738,7 @@
           "sources": [
             "https://www.make-it-in-germany.com/en/visa-residence/opportunity-card"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Recognition Partnership (§16d(3))",
@@ -852,7 +852,7 @@
           "sources": [
             "https://www.gov.uk/skilled-worker-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Global Talent visa",
@@ -888,7 +888,7 @@
           "sources": [
             "https://www.gov.uk/global-talent"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "High Potential Individual (HPI) visa",
@@ -924,7 +924,7 @@
           "sources": [
             "https://www.gov.uk/high-potential-individual-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Innovator Founder visa",
@@ -960,7 +960,7 @@
           "sources": [
             "https://www.gov.uk/innovator-founder-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Scale-up Worker visa",
@@ -996,7 +996,7 @@
           "sources": [
             "https://www.gov.uk/scale-up-worker-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "India Young Professionals Scheme (IYPS)",
@@ -1031,7 +1031,7 @@
           "sources": [
             "https://www.gov.uk/india-young-professionals-scheme-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         }
       ]
     },
@@ -1073,7 +1073,7 @@
           "sources": [
             "https://www.mom.gov.sg/passes-and-permits/employment-pass"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "S Pass",
@@ -1109,7 +1109,7 @@
           "sources": [
             "https://www.mom.gov.sg/passes-and-permits/s-pass"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Personalised Employment Pass (PEP)",
@@ -1144,7 +1144,7 @@
           "sources": [
             "https://www.mom.gov.sg/passes-and-permits/personalised-employment-pass"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Overseas Networks & Expertise Pass (ONE Pass)",
@@ -1180,7 +1180,7 @@
           "sources": [
             "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "EntrePass",
@@ -1330,7 +1330,7 @@
           "sources": [
             "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Green Visa — Freelancer / Self-Employed (5-year)",
@@ -1366,7 +1366,7 @@
           "sources": [
             "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Green Visa — Investor / Business Partner (5-year)",
@@ -1438,7 +1438,7 @@
           "sources": [
             "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Golden Visa — Investors (10-year)",
@@ -1606,7 +1606,7 @@
             "occupation_list_required": "No list — job must be a 'specialty occupation'",
             "notes": "Cap-subject cases need electronic registration first (USD 215 per beneficiary, verified). From 21 Sep 2025 a USD 100,000 Proclamation payment is required for certain petitions for beneficiaries outside the US without a valid H-1B visa (verified on the USCIS H-1B page) — check the live USCIS page, as litigation/reporting changes the picture."
           },
-          "fees": "Registration USD 215 (verified). I-129 base from G-1055 (re-verify): USD 780 paper / 730 online; USD 460 small employers/nonprofits; Asylum Program Fee USD 600/300/0; ACWIA USD 1,500/750; Fraud Prevention USD 500; premium processing (I-907) USD 2,965. Plus the USD 100,000 Proclamation payment where it applies. State Dept visa fee UNVERIFIED.",
+          "fees": "Registration USD 215 (verified). I-129 base from G-1055 (re-verify): USD 780 paper / 730 online; USD 460 small employers/nonprofits; Asylum Program Fee USD 600/300/0; ACWIA USD 1,500/750; Fraud Prevention USD 500; premium processing (I-907) USD 2,965. The USD 100,000 payment under the September 2025 Proclamation is not currently being collected: the USCIS guidance implementing it was vacated by a US federal court on 8 Jun 2026 and USCIS states it is complying with that order (checked 25 Dec 2026); the position could change if the order is lifted. State Dept visa fee UNVERIFIED.",
           "family": {
             "spouse": "Spouse and unmarried children under 21 in H-4 status",
             "spouse_work": "Generally NO — only certain H-4 spouses (once the H-1B worker's green-card process has started, e.g. approved immigrant petition) may get an EAD",
@@ -1614,7 +1614,7 @@
             "parents": "Never derivatives — no parent route from H-1B."
           },
           "pr_path": "Temporary status only (6-year max with exceptions). Green card normally via employer EB-2/EB-3 (or EB-1) — subject to the India backlog. Citizenship generally 5 years after the green card.",
-          "obstacles": "Cap + wage-weighted selection means no offer at a strong wage level = weak odds; the USD 100,000 payment changes employer economics for overseas hires; the real long-term bottleneck is the India EB queue (see EB-2). After job loss there is a grace period of up to 60 days to find a new employer/change status/depart.",
+          "obstacles": "Cap + wage-weighted selection means no offer at a strong wage level = weak odds; the USD 100,000 Proclamation payment is not currently collected (implementing guidance vacated by a federal court, June 2026) but would change employer economics for overseas hires if it returns; the real long-term bottleneck is the India EB queue (see EB-2). After job loss there is a grace period of up to 60 days to find a new employer/change status/depart.",
           "next_steps": [
             "Secure a genuine specialty-occupation offer",
             "Compare the offered wage with the DOL prevailing wage (it drives weighted selection)",
@@ -1626,7 +1626,7 @@
             "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
             "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "L-1A / L-1B Intracompany Transferee",
@@ -1966,7 +1966,7 @@
           "sources": [
             "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Straight to Residence Visa (Green List Tier 1)",
@@ -2003,7 +2003,7 @@
           "sources": [
             "https://www.immigration.govt.nz/visas/straight-to-residence-visa/"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Work to Residence Visa (Green List Tier 2)",
@@ -2040,7 +2040,7 @@
           "sources": [
             "https://www.immigration.govt.nz/visas/work-to-residence-visa/"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Accredited Employer Work Visa (AEWV)",
@@ -2077,13 +2077,13 @@
           "sources": [
             "https://www.immigration.govt.nz/aewv"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "India Skilled Work Visa (NZ–India FTA)",
           "category": "employer-sponsored",
           "who_for": "Citizens of India, outside NZ, with a full-time offer in a listed skilled occupation from an AEWV-accredited employer.",
-          "requirements": "In force 20 Oct 2026 under the NZ–India FTA. Indian passport holders only; must be OUTSIDE NZ for the first visa. Employer must be AEWV-accredited; NO job check required. Offer must be full-time (≥30 hrs/wk) in one of 11 listed occupations with per-sector caps on visas available (as at 20 Oct 2026: Software Engineer/Software & Applications Programmers/ICT Project Manager 1,000; Civil/Mechanical/Structural/Environmental Engineer 1,000; Construction Project Manager/Building Project Manager 700; Primary and Secondary School Teacher 500; Registered Nurse 900; Physiotherapist 300; FTA-wide ceiling of 5,000 Temporary Employment Entry holders in NZ at any time across skilled + iconic categories). Occupation-specific qualification/experience rules apply (e.g. ICT: a specified qualification route or ≥5 years' experience); NZ registration where required. An acceptable English test (≤2 years, in-person) is MANDATORY — per-occupation minimum scores are UNVERIFIED and not coded. Maximum total stay 3 years; then 3 years outside NZ before another India Skilled/Iconic visa. Fee UNVERIFIED — do NOT assume the AEWV fee.",
+          "requirements": "In force 20 Oct 2026 under the NZ–India FTA. Indian passport holders only; must be OUTSIDE NZ for the first visa. Employer must be AEWV-accredited; NO job check required. Offer must be full-time (≥30 hrs/wk) in one of the listed occupations, which sit in six sector groups with per-sector caps on visas available (as at 20 Oct 2026: Software Engineer/Software & Applications Programmers/ICT Project Manager 1,000; Civil/Mechanical/Structural/Environmental Engineer 1,000; Construction Project Manager/Building Project Manager 700; Primary and Secondary School Teacher 500; Registered Nurse 900; Physiotherapist 300; FTA-wide ceiling of 5,000 Temporary Employment Entry holders in NZ at any time across skilled + iconic categories). Occupation-specific qualification/experience rules apply (e.g. ICT: a specified qualification route or ≥5 years' experience); NZ registration where required. An acceptable English test (≤2 years, in-person) is MANDATORY — per-occupation minimum scores are UNVERIFIED and not coded. Maximum total stay 3 years; then 3 years outside NZ before another India Skilled/Iconic visa. Fee from NZD 1,355 (see fees).",
           "checker": {
             "age_max": null,
             "needs_job_offer": true,
@@ -2095,7 +2095,7 @@
             "occupation_list_required": "Closed list of 11 occupations with per-sector caps",
             "notes": "Citizenship gate: Indian citizens only, applying from outside NZ. CRITICAL: time on this visa does NOT count toward any skilled-residence work-experience requirement."
           },
-          "fees": "UNVERIFIED — no official figure confirmed; do not reuse the AEWV NZD $1,540",
+          "fees": "From NZD $1,355 (application fee + immigration levy; INZ lists the cost from NZD 1,355 — corroborated in multiple December 2026 reproductions of the INZ page; re-confirm on the INZ fees page before lodging)",
           "family": {
             "spouse": "UNVERIFIED — partner/child support rights not confirmed on official pages read; do not assume AEWV rules",
             "spouse_work": "UNVERIFIED",
@@ -2114,7 +2114,7 @@
           "sources": [
             "https://www.immigration.govt.nz/visas/india-skilled-work-visa/"
           ],
-          "verified": "2026-11-12"
+          "verified": "2026-12-25"
         },
         {
           "name": "Active Investor Plus Visa",
