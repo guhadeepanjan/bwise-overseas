@@ -101,7 +101,7 @@
     },
     {
       keys: ["where", "located", "location", "country do you serve"],
-      answer: "BWise Overseas works online with families and professionals across borders — our Fact Check alone covers universities in Singapore, the UAE, Canada, the USA, the UK and Australia.",
+      answer: "BWise Overseas works online with families and professionals across borders — our Fact Check alone covers universities in Singapore, the UAE, Canada, the USA, the UK, Australia, Germany, New Zealand, Hong Kong, Japan, China and South Korea.",
       link: ["about.html", "About BWise Overseas"]
     },
     {
@@ -200,6 +200,11 @@
     body.appendChild(row);
     scrollDown();
     return d;
+  }
+  function escT(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
   }
   function user(text) {
     var d = document.createElement("div");
@@ -326,7 +331,7 @@
   function requestOtp(email) {
     state.pendingEmail = email;
     state.step = "otp";
-    bot("To keep your results private, I've sent a <b>6-digit verification code</b> to <b>" + email + "</b>. Please enter it below — it expires in 10 minutes.");
+    bot("To keep your results private, I've sent a <b>6-digit verification code</b> to <b>" + escT(email) + "</b>. Please enter it below — it expires in 10 minutes.");
     jsonp(OTP_ENDPOINT + "?action=send&email=" + encodeURIComponent(email), function (res) {
       if (!res || !res.ok) {
         bot("Hmm, the code could not be sent just now" + (res && res.error === "wait_before_resend" ? " — a code was sent very recently, please check your inbox or wait a minute and resend." : ". Please check the address and use Resend below."));
@@ -371,7 +376,7 @@
       err.style.display = "none";
       inp.value = "";
       jsonp(OTP_ENDPOINT + "?action=send&email=" + encodeURIComponent(email), function (res) {
-        if (res && res.ok) bot("A fresh code is on its way to <b>" + email + "</b>.");
+        if (res && res.ok) bot("A fresh code is on its way to <b>" + escT(email) + "</b>.");
         else if (res && res.error === "wait_before_resend") showErr("A code was sent very recently — please wait a minute, then resend.");
         else showErr("The code could not be sent just now. Please try again in a moment.");
       });
