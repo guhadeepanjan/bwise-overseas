@@ -161,7 +161,7 @@
     } else if (/Skilled Migrant Category/.test(name)) {
       var qp = p.edu === 3 ? "an overseas bachelor's degree scores 4 of the 6 points, per the official INZ table" : p.edu >= 4 ? "a higher qualification can carry up to 6 points; the exact value depends on assessment by NZQA" : p.edu === 2 ? "a diploma-level qualification sits at the lower end of the points scale; NZQA assessment decides its value" : "school-level education scores at the bottom of the points scale";
       out = "<b>Indicative estimate — not an official calculation:</b> this category requires 6 points. On your answers, " + qp +
-        ". The remaining points can come only from skilled work in New Zealand, and an offer of employment from an accredited New Zealand employer is mandatory for this visa. There is no offshore route into New Zealand on points alone.";
+        ". The remaining points can come only from skilled work in New Zealand, and an offer of employment from an accredited New Zealand employer is mandatory for this visa. There is no offshore route into New Zealand on points alone. Two further pathways sit in the same visa — Skilled Work Experience and Trades & Technician — which do not use points; the detailed route review sets them out.";
     }
     return out;
   }
