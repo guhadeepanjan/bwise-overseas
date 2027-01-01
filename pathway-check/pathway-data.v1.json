@@ -636,13 +636,13 @@
           "name": "Work visa for qualified professionals (§§18a/18b)",
           "category": "employer-sponsored",
           "who_for": "Professionals with a recognised vocational or academic qualification and a German job offer in that qualification's field.",
-          "requirements": "Qualification must be recognised in Germany (vocational training or degree). Concrete job offer related to the qualification. No general salary floor for applicants under 45. Applicants aged 45+ must earn at least €55,770 (2026) or prove adequate pension provision. Settlement after 3 years (2 years if trained in Germany).",
+          "requirements": "Qualification must be recognised in Germany (vocational training or degree). Concrete job offer related to the qualification. No general salary floor for applicants under 45. Applicants aged 45+ must earn at least €55,770 (2026), rising to €58,410 from 1 January 2027 (Federal Ministry of the Interior notice, Bundesanzeiger, 22 December 2026), or prove adequate pension provision. Settlement after 3 years (2 years if trained in Germany).",
           "checker": {
             "age_max": null,
             "needs_job_offer": true,
             "points_system": null,
             "min_language": "Not a general legal requirement for §§18a/18b; employers often require German in practice",
-            "funds_or_salary_threshold": "No floor under 45; €55,770 (2026) or pension proof if 45+",
+            "funds_or_salary_threshold": "No floor under 45; €55,770 (2026), €58,410 from 1 Jan 2027, or pension proof if 45+",
             "min_education": "Recognised vocational qualification or degree",
             "min_experience_years": null,
             "occupation_list_required": "Job must match the recognised qualification",
@@ -660,25 +660,25 @@
           "next_steps": [
             "Start recognition of your qualification (anerkennung-in-deutschland.de)",
             "Secure a matching job offer",
-            "If 45+, check the €55,770/pension rule before accepting terms",
+            "If 45+, check the €55,770 (2026) / €58,410 (from 1 Jan 2027) rule or the pension-provision alternative before accepting terms",
             "Apply for the work visa"
           ],
           "sources": [
             "https://www.make-it-in-germany.com/en/visa-residence/types/work-qualified-professionals"
           ],
-          "verified": "2026-11-12"
+          "verified": "2027-01-01"
         },
         {
           "name": "Professionally experienced workers (§19c(2))",
           "category": "employer-sponsored",
           "who_for": "Experienced professionals whose foreign qualification is state-recognised at home but who do not want full German recognition first.",
-          "requirements": "No German recognition procedure required. At least 2 years' relevant professional experience in the last 5 years, plus a state-recognised qualification (vocational training of at least 2 years or a degree) from the country of training. German job offer required. SALARY FIGURE CONFLICT: the route document states €45,630 while the Act overview states €45,934.20 — neither figure is coded until resolved against the primary source.",
+          "requirements": "No German recognition procedure required. At least 2 years' relevant professional experience in the last 5 years, plus a state-recognised qualification (vocational training of at least 2 years or a degree) from the country of training. German job offer required. Salary: at least €45,630 gross/year in 2026 — 45% of the pension-insurance contribution ceiling under §6 of the Employment Ordinance, the figure the Federal Foreign Office overview publishes for this route (€45,934.20 is the EU Blue Card's reduced threshold, a different route) — rising to €47,790 from 1 January 2027. Applicants aged 45+ need €55,770 (2026) / €58,410 (from 1 Jan 2027) or adequate pension provision. The under-45 salary floor does not apply if the employer is bound by a collective agreement and pays under it.",
           "checker": {
             "age_max": null,
             "needs_job_offer": true,
             "points_system": null,
             "min_language": null,
-            "funds_or_salary_threshold": "UNVERIFIED — €45,630 vs €45,934.20 conflict between official pages; do not hard-code",
+            "funds_or_salary_threshold": "€45,630/yr (2026), €47,790 from 1 Jan 2027; €55,770 (2026) / €58,410 (2027) if 45+, or pension proof; collective-agreement employers exempt from the under-45 floor",
             "min_education": "State-recognised qualification in home country (no German recognition needed)",
             "min_experience_years": 2,
             "occupation_list_required": null,
@@ -692,17 +692,17 @@
             "parents": "Possible for titles first issued on/after 1 Mar 2024 (§36) with self-funded subsistence/insurance — verify case by case."
           },
           "pr_path": "Leads to settlement under the skilled-worker rules after the qualifying period (verify exact period for this title before publishing).",
-          "obstacles": "The unresolved salary-threshold conflict must be settled before the checker can test salary for this route.",
+          "obstacles": "Salary thresholds reset every January with the pension-insurance contribution ceiling — re-check the current figure before applying.",
           "next_steps": [
             "Document 2 years' relevant experience from the last 5",
             "Confirm your home-country qualification is state-recognised",
             "Secure a German job offer",
-            "Verify the current salary threshold on the primary BAMF source, then apply"
+            "Check your offer meets the current salary threshold (€45,630 in 2026; €47,790 from 1 Jan 2027), then apply"
           ],
           "sources": [
             "https://www.make-it-in-germany.com/en/visa-residence/types/other"
           ],
-          "verified": "2026-11-12"
+          "verified": "2027-01-01"
         },
         {
           "name": "Opportunity Card (Chancenkarte)",
